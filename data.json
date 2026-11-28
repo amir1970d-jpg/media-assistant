@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 11
+   "count": 10
   },
   {
    "name": "کارنامه",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 26
+   "count": 25
   },
   {
    "name": "ایسنا",
@@ -75,6 +75,15 @@
    "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209141-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%D9%85%D8%A7%D8%AF%D8%B1-%D9%86%DB%8C%D9%85-%D8%A8%D9%87%D8%A7-%D8%B4%D8%AF",
    "source": "هنرآنلاین",
    "kind": "news",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28"
+  },
+  {
+   "id": "b14836bbf892",
+   "title": "جنگ سگ‌های نگهبان با حضور رومی و مرد عنکبوتی ویژه روز مادر پردیس سینمایی شمیران - سالن پنج (قرمز) جمعه ۱۳ آذر ۱۵:۳۰ ۸۰۰,۰۰۰ تا ۳۵۰,۰۰۰ تومان خرید بلیت ٪۲۰",
+   "url": "https://www.tiwall.com/p/paw.patrol42",
+   "source": "تیوال",
+   "kind": "other",
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28"
   },
@@ -1480,7 +1489,7 @@
    "source": "تیوال",
    "kind": "workshop",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-09"
+   "last_seen": "2026-11-28"
   },
   {
    "id": "8149f57036d4",
@@ -2941,5 +2950,5 @@
    "last_seen": "2026-11-26"
   }
  ],
- "updated": "2026-11-28T14:38+00:00"
+ "updated": "2026-11-28T23:01+00:00"
 }
