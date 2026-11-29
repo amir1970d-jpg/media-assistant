@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 8
+   "count": 1
   },
   {
    "name": "کارنامه",
@@ -41,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 36
+   "count": 34
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -58,8 +58,9 @@
   {
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
-   "status": "ok",
-   "count": 26
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='honaronline.ir', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HT",
+   "count": 0
   },
   {
    "name": "ایسنا",
@@ -69,6 +70,15 @@
   }
  ],
  "items": [
+  {
+   "id": "70b90629ff48",
+   "title": "یادداشت علی نعیمی درباره نمایش «سه دقیقه تا پایان جهان» به کارگردانی تینو صالحی",
+   "url": "https://www.tiwall.com/news/sehdaghigheh.review3",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
   {
    "id": "22adddf5ae9e",
    "title": "اشک‌های مهران غفوریان در سوگ غلامرضا نیکخواه + فیلم",
@@ -1498,7 +1508,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "4d249fe30f10",
@@ -1741,7 +1751,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-21"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "ae56cdc68803",
@@ -1786,7 +1796,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-17"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "c8af11b0e18a",
@@ -1867,7 +1877,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "5dba58dcb933",
@@ -1957,7 +1967,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-19"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "c6dc0b4e2bbd",
@@ -2038,7 +2048,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-17"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "3f6dfa6db91c",
@@ -2923,5 +2933,5 @@
    "last_seen": "2026-11-26"
   }
  ],
- "updated": "2026-11-29T04:11+00:00"
+ "updated": "2026-11-29T14:39+00:00"
 }
