@@ -58,9 +58,8 @@
   {
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='honaronline.ir', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HT",
-   "count": 0
+   "status": "ok",
+   "count": 26
   },
   {
    "name": "ایسنا",
@@ -70,6 +69,33 @@
   }
  ],
  "items": [
+  {
+   "id": "ec0a6954132b",
+   "title": "«ذوق مرگ» پژمان جمشیدی از ۱۱ آذرماه سینماها",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209160-%D8%B0%D9%88%D9%82-%D9%85%D8%B1%DA%AF-%D9%BE%DA%98%D9%85%D8%A7%D9%86-%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%A7%D8%B2-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D9%87%D8%A7",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "id": "b561a1729d38",
+   "title": "نسخه ترکیه ای سریال پایتخت ساخته می شود + عکس",
+   "url": "https://honaronline.ir/بخش-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86-28/209165-%D9%86%D8%B3%D8%AE%D9%87-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%A7%DB%8C-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D8%B3%D8%A7%D8%AE%D8%AA%D9%87-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B9%DA%A9%D8%B3",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "id": "72529147095d",
+   "title": "نمایشگاه بین المللی کتاب تهران دی‌ماه برگزار می شود",
+   "url": "https://honaronline.ir/بخش-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-8/209166-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "exhibition",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
   {
    "id": "70b90629ff48",
    "title": "یادداشت علی نعیمی درباره نمایش «سه دقیقه تا پایان جهان» به کارگردانی تینو صالحی",
@@ -2933,5 +2959,5 @@
    "last_seen": "2026-11-26"
   }
  ],
- "updated": "2026-11-29T14:39+00:00"
+ "updated": "2026-11-29T23:25+00:00"
 }
