@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 10
+   "count": 8
   },
   {
    "name": "کارنامه",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 25
+   "count": 26
   },
   {
    "name": "ایسنا",
@@ -69,6 +69,15 @@
   }
  ],
  "items": [
+  {
+   "id": "22adddf5ae9e",
+   "title": "اشک‌های مهران غفوریان در سوگ غلامرضا نیکخواه + فیلم",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209151-%D8%A7%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C-%D9%85%D9%87%D8%B1%D8%A7%D9%86-%D8%BA%D9%81%D9%88%D8%B1%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D9%88%DA%AF-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D9%86%DB%8C%DA%A9%D8%AE%D9%88%D8%A7%D9%87-%D9%81%DB%8C%D9%84%D9%85",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
   {
    "id": "f22bffed6299",
    "title": "سینماها در روز مادر نیم‌ بها شد",
@@ -364,7 +373,7 @@
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "d89c5ca4680c",
@@ -373,7 +382,7 @@
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "b111258fb272",
@@ -1447,42 +1456,6 @@
    "last_seen": "2026-11-14"
   },
   {
-   "id": "abb9917a10be",
-   "title": "مستندهای «میراث آب و آینه» و «عکاس کشتی نوح» در راه جشنواره «سینماحقیقت»",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208759-%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D9%87%D8%A7%DB%8C-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D8%A2%D8%A8-%D8%A2%DB%8C%D9%86%D9%87-%D8%B9%DA%A9%D8%A7%D8%B3-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%86%D9%88%D8%AD-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-10-31",
-   "last_seen": "2026-10-31"
-  },
-  {
-   "id": "88829842e319",
-   "title": "محسن حسن‌زاده دبیر جشنواره تئاتر «دارا رُخ» شد",
-   "url": "https://www.tiwall.com/news/dararokh.fest",
-   "source": "تیوال",
-   "kind": "other",
-   "first_seen": "2026-10-31",
-   "last_seen": "2026-10-31"
-  },
-  {
-   "id": "3fc7d1739c71",
-   "title": "برندگان جوایز آسیا پاسیفیک معرفی شدند؛ دست خالی فیلمسازان ایرانی",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208767-%D8%A8%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%AC%D9%88%D8%A7%DB%8C%D8%B2-%D8%A2%D8%B3%DB%8C%D8%A7-%D9%BE%D8%A7%D8%B3%DB%8C%D9%81%DB%8C%DA%A9-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF-%D8%AF%D8%B3%D8%AA-%D8%AE%D8%A7%D9%84%DB%8C-%D9%81%DB%8C%D9%84%D9%85%D8%B3%D8%A7%D8%B2%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-10-31",
-   "last_seen": "2026-10-31"
-  },
-  {
-   "id": "37834d763d23",
-   "title": "فروش ۷۰ میلیاردی سینمای ایران در هفته سی‌ودوم سال",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208760-%D9%81%D8%B1%D9%88%D8%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%B3%DB%8C-%D9%88%D8%AF%D9%88%D9%85-%D8%B3%D8%A7%D9%84",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-10-31",
-   "last_seen": "2026-10-31"
-  },
-  {
    "id": "495cb333685e",
    "title": "نمایش لبخندم رفت ن و ک: مجتبی ترکمان تماشاخانه هیلاج - کارگاه نمایش ۰۷ تا ۲۲ آبان ۱۹:۳۰ ۲۰۰,۰۰۰ تومان خرید بلیت",
    "url": "https://www.tiwall.com/p/labkhand3",
@@ -1597,7 +1570,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "35760f7a8f19",
@@ -2092,7 +2065,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "fba0b8ba504e",
@@ -2254,7 +2227,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-11-29"
   },
   {
    "id": "ccebf0ee8e4e",
@@ -2950,5 +2923,5 @@
    "last_seen": "2026-11-26"
   }
  ],
- "updated": "2026-11-28T23:01+00:00"
+ "updated": "2026-11-29T04:11+00:00"
 }
