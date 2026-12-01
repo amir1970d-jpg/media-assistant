@@ -41,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 35
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 31
+   "count": 30
   },
   {
    "name": "ایسنا",
@@ -1483,51 +1483,6 @@
    "last_seen": "2026-11-03"
   },
   {
-   "id": "fda05aa6d239",
-   "title": "۱۷۳ هنرمند در جشنواره هنرهای تجسمی جوانان رقابت می‌کنند",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-4/208781-%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF-%D8%AF%D8%B1-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%87%D9%86%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-%D8%AC%D9%88%D8%A7%D9%86%D8%A7%D9%86-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%85%DB%8C-%DA%A9%D9%86%D9%86%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-02",
-   "last_seen": "2026-11-02"
-  },
-  {
-   "id": "ae9a8ebcbb6d",
-   "title": "تصمیم شورای عالی سینما برای مسکن هنرمندان",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208789-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C-%D8%B9%D8%A7%D9%84%DB%8C-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B3%DA%A9%D9%86-%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-02",
-   "last_seen": "2026-11-02"
-  },
-  {
-   "id": "75b078b285ac",
-   "title": "تأثیر نور و شرایط عکاسی بر کیفیت تصویر",
-   "url": "https://yphc.ir/news/104304/%d8%aa%d8%a3%d8%ab%db%8c%d8%b1-%d9%86%d9%88%d8%b1-%d9%88-%d8%b4%d8%b1%d8%a7%db%8c%d8%b7-%d8%b9%da%a9%d8%a7%d8%b3%db%8c-%d8%a8%d8%b1-%da%a9%db%8c%d9%81%db%8c%d8%aa-%d8%aa%d8%b5%d9%88%db%8c%d8%b1/",
-   "source": "باشگاه عکاسان جوان",
-   "kind": "workshop",
-   "first_seen": "2026-11-02",
-   "last_seen": "2026-11-02"
-  },
-  {
-   "id": "20b5e3b7eca9",
-   "title": "رقیب خانه سینما و تئاتر نیستیم/ دنبال استفاده از ظرفیت‌های متقابل هستیم",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208780-%D8%B1%D9%82%DB%8C%D8%A8-%D8%AE%D8%A7%D9%86%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%86%DB%8C%D8%B3%D8%AA%DB%8C%D9%85-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%B3%D8%AA%DB%8C%D9%85",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-02",
-   "last_seen": "2026-11-02"
-  },
-  {
-   "id": "17dae36db101",
-   "title": "تأملی بر نمایش «قطع رابطه در خانه» نوشته تریستان پتی‌ژرار و کارگردانی مازیار سیدی",
-   "url": "https://www.tiwall.com/news/rabeteh4.etemad",
-   "source": "تیوال",
-   "kind": "other",
-   "first_seen": "2026-11-02",
-   "last_seen": "2026-11-02"
-  },
-  {
    "id": "f66f37e01e54",
    "title": "نمایشگاه «جست‌وجوی ایران»",
    "url": "https://tmoca.com/exhibitions/in-search-of-iran/",
@@ -1562,15 +1517,6 @@
    "kind": "workshop",
    "first_seen": "2026-10-26",
    "last_seen": "2026-11-24"
-  },
-  {
-   "id": "8832c8c8cb35",
-   "title": "محسن راستانی، عکاس برجسته مستند ایران درگذشت",
-   "url": "https://yphc.ir/news/104277/%d9%85%d8%ad%d8%b3%d9%86-%d8%b1%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%db%8c%d8%8c-%d8%b9%da%a9%d8%a7%d8%b3-%d8%a8%d8%b1%d8%ac%d8%b3%d8%aa%d9%87-%d9%85%d8%b3%d8%aa%d9%86%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/",
-   "source": "باشگاه عکاسان جوان",
-   "kind": "workshop",
-   "first_seen": "2026-10-26",
-   "last_seen": "2026-11-02"
   },
   {
    "id": "1da83012a682",
@@ -1660,7 +1606,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-01"
   },
   {
    "id": "02caeaea5fc8",
@@ -1669,7 +1615,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-01"
   },
   {
    "id": "fdb61c89afa0",
@@ -1885,7 +1831,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-01"
   },
   {
    "id": "9c838715f51b",
@@ -1894,7 +1840,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-01"
   },
   {
    "id": "8994a1317086",
@@ -2029,7 +1975,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-20"
+   "last_seen": "2026-12-01"
   },
   {
    "id": "8aa0b8940500",
@@ -2308,7 +2254,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-01"
   },
   {
    "id": "bbcd5c033af2",
@@ -2740,7 +2686,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-23"
+   "last_seen": "2026-12-01"
   },
   {
    "id": "3a51cde16a5e",
@@ -2866,7 +2812,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-22"
+   "last_seen": "2026-12-01"
   },
   {
    "id": "1b1ddf3a0e3a",
@@ -2941,5 +2887,5 @@
    "last_seen": "2026-11-26"
   }
  ],
- "updated": "2026-11-30T17:34+00:00"
+ "updated": "2026-12-01T07:58+00:00"
 }
