@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 18
+   "count": 16
   },
   {
    "name": "کارنامه",
@@ -23,13 +23,12 @@
    "name": "موزه هنرهای معاصر تهران",
    "url": "https://tmoca.com",
    "status": "ok",
-   "count": 3
+   "count": 5
   },
   {
    "name": "مدرسه فیلمسازی مستند دانشگاه تهران",
    "url": "https://eec.ut.ac.ir",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='eec.ut.ac.ir', port=443): Read timed out. (read timeout=25)",
+   "status": "ok",
    "count": 0
   },
   {
@@ -42,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 35
+   "count": 37
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -53,15 +52,14 @@
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
    "url": "https://mftzf.com/departments/هنر-و-سینما/عکاسی-و-تصویر-برداری",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='mftzf.com', port=443): Read timed out. (read timeout=25)",
-   "count": 0
+   "status": "ok",
+   "count": 12
   },
   {
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 23
+   "count": 25
   },
   {
    "name": "ایسنا",
@@ -77,6 +75,15 @@
    "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209240-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D9%87%D8%A7%DB%8C-%D8%A8%D8%AE%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA",
    "source": "هنرآنلاین",
    "kind": "news",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "e428ad73d2f6",
+   "title": "نمایشگاه «جست‌وجوی ایران» تمدید شد",
+   "url": "https://tmoca.com/exhibitions/current/%d9%86%d9%85%d8%a7%db%8c%d8%b4%da%af%d8%a7%d9%87-%d8%ac%d8%b3%d8%aa%d9%88%d8%ac%d9%88%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%aa%d9%85%d8%af%db%8c%d8%af-%d8%b4%d8%af/",
+   "source": "موزه هنرهای معاصر تهران",
+   "kind": "exhibition",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
@@ -99,11 +106,47 @@
    "last_seen": "2026-12-04"
   },
   {
+   "id": "d188797e985d",
+   "title": "معرفی ۱۰ فیلم برتر سال ۲۰۲۶",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209248-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%81%DB%8C%D9%84%D9%85-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%B3%D8%A7%D9%84",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "id": "c5c455402f40",
    "title": "نمایشگاه‌های جاری",
    "url": "https://tmoca.com/category/exhibitions/current/",
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "97622a842763",
+   "title": "امام جمعه بم: جشنواره موسیقی نواحی فرصتی برای حفظ و تقویت موسیقی اصیل ایرانی است",
+   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209246-%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D8%A8%D9%85-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D9%86%D9%88%D8%A7%D8%AD%DB%8C-%D9%81%D8%B1%D8%B5%D8%AA%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%81%D8%B8-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%A7%D8%B5%DB%8C%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "8a90634a28c1",
+   "title": "نمایش نگو نمیشه شاد، موزیکال و عروسکی ن و ک: پویا شش پری پردیس تئاتر تهران - سالن سینما از ۱۳ آذر ۱۴۰۵ ( پنجشبه و جمعه‌ها) ۱۶:۳۰ ۲۵۰,۰۰۰ تومان خرید بلیت ٪۱۰",
+   "url": "https://www.tiwall.com/p/nagoonemishe10",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "6862852f2acb",
+   "title": "فیلم خشت و آینه خانه بوکلند جمعه ۱۳ آذر ۱۸:۰۰ ۲۰۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/khesht.va.ayeneh02",
+   "source": "تیوال",
+   "kind": "other",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
@@ -117,11 +160,38 @@
    "last_seen": "2026-12-04"
   },
   {
+   "id": "444c916092df",
+   "title": "نمایش فیلم «باشو، غریبه کوچک» در سینماتک موزه هنرهای معاصر",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209249-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%81%DB%8C%D9%84%D9%85-%D8%A8%D8%A7%D8%B4%D9%88-%D8%BA%D8%B1%DB%8C%D8%A8%D9%87-%DA%A9%D9%88%DA%86%DA%A9-%D8%AF%D8%B1-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AA%DA%A9-%D9%85%D9%88%D8%B2%D9%87-%D9%87%D9%86%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "32081b544fc8",
+   "title": "«رئیسعلی دلواری» به جشنواره فجر نمی‌رسد",
+   "url": "https://honaronline.ir/بخش-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86-28/209243-%D8%B1%D8%A6%DB%8C%D8%B3%D8%B9%D9%84%DB%8C-%D8%AF%D9%84%D9%88%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%81%D8%AC%D8%B1-%D9%86%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "id": "301c68166d98",
    "title": "نمایشگاه‌های پیشین",
    "url": "https://tmoca.com/category/exhibitions/past/",
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "246a83c7db6e",
+   "title": "اکران فیلم انتقام جویان: دوباره پایان بازی شهرکتاب الهیه جمعه ۱۳ آذر ۱۷:۰۰ ۳۵۰,۰۰۰ تومان خرید بلیت ٪۲۵",
+   "url": "https://www.tiwall.com/p/avengers.endgame02",
+   "source": "تیوال",
+   "kind": "other",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
@@ -1698,7 +1768,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-11-23"
+   "last_seen": "2026-12-04"
   },
   {
    "id": "01f060121eb6",
@@ -2031,7 +2101,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-17"
+   "last_seen": "2026-12-04"
   },
   {
    "id": "314176bbe747",
@@ -2157,7 +2227,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-04"
   },
   {
    "id": "4eb3dcc28e8e",
@@ -2184,7 +2254,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-04"
   },
   {
    "id": "06d7c7c3d18b",
@@ -2409,7 +2479,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-04"
   },
   {
    "id": "b5f0fb571e1e",
@@ -2976,7 +3046,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-18"
+   "last_seen": "2026-12-04"
   },
   {
    "id": "0d1d9d3412f8",
@@ -3024,5 +3094,5 @@
    "last_seen": "2026-12-03"
   }
  ],
- "updated": "2026-12-04T09:21+00:00"
+ "updated": "2026-12-04T19:58+00:00"
 }
