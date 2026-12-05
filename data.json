@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 16
+   "count": 15
   },
   {
    "name": "کارنامه",
@@ -41,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 36
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -535,7 +535,7 @@
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "8d8603f6562a",
@@ -544,7 +544,7 @@
    "source": "تیوال",
    "kind": "workshop",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "4f93abc2f7fd",
@@ -1138,7 +1138,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "f99dac9e4bc1",
@@ -1165,7 +1165,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "de31e14e25e8",
@@ -1183,7 +1183,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "d23286d7e737",
@@ -1237,7 +1237,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "73894912f344",
@@ -1264,7 +1264,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "62159a0b58f5",
@@ -1273,7 +1273,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "4aad48e121e4",
@@ -1291,7 +1291,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "170c41e94ac3",
@@ -1309,7 +1309,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "06db1c997fd1",
@@ -1318,7 +1318,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "d3b64b849930",
@@ -1645,33 +1645,6 @@
    "last_seen": "2026-11-07"
   },
   {
-   "id": "deaec0a6912c",
-   "title": "خبرهایی از هفته تصویرگری و نمایشگاه پینوکیو؛ «در جستجوی ایران» آغاز شد",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-4/208825-%D8%AE%D8%A8%D8%B1%D9%87%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%87%D9%81%D8%AA%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DA%AF%D8%B1%DB%8C-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%DB%8C%D9%86%D9%88%DA%A9%DB%8C%D9%88-%D8%AF%D8%B1-%D8%AC%D8%B3%D8%AA%D8%AC%D9%88%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "exhibition",
-   "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06"
-  },
-  {
-   "id": "8696ad36109d",
-   "title": "۹۸ فیلم متقاضی حضور در بخش دانشجویی جشنواره «سینماحقیقت» شدند",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208823-%D9%81%DB%8C%D9%84%D9%85-%D9%85%D8%AA%D9%82%D8%A7%D8%B6%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A8%D8%AE%D8%B4-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%B4%D8%AF%D9%86%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06"
-  },
-  {
-   "id": "34206da0c80e",
-   "title": "بازگشایی چند سالن به یاد سینماهای تعطیل‌شده",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208824-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%DA%86%D9%86%D8%AF-%D8%B3%D8%A7%D9%84%D9%86-%D8%A8%D9%87-%DB%8C%D8%A7%D8%AF-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D9%87%D8%A7%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF%D9%87",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06"
-  },
-  {
    "id": "b4fece0007c0",
    "title": "مجموعه عکس «خاطره‌های زمین»",
    "url": "https://yphc.ir/news/104367/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d9%87-%d8%b9%da%a9%d8%b3-%d8%ae%d8%a7%d8%b7%d8%b1%d9%87%d9%87%d8%a7%db%8c-%d8%b2%d9%85%db%8c%d9%86/",
@@ -1786,7 +1759,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "89ec57a9a1fd",
@@ -1885,7 +1858,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "f1edb63104d9",
@@ -1894,7 +1867,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "c73dfc11d0e5",
@@ -1912,7 +1885,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "b90b8dc6afe3",
@@ -1930,7 +1903,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "bb7b817cf79b",
@@ -2443,7 +2416,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "c8409a24fa5d",
@@ -3094,5 +3067,5 @@
    "last_seen": "2026-12-03"
   }
  ],
- "updated": "2026-12-04T19:58+00:00"
+ "updated": "2026-12-05T04:54+00:00"
 }
