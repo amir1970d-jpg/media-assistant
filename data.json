@@ -41,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 0
+   "count": 36
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 22
+   "count": 23
   },
   {
    "name": "ایسنا",
@@ -79,11 +79,29 @@
    "last_seen": "2026-12-05"
   },
   {
+   "id": "d95169fd7ddf",
+   "title": "مخاطب 100 هزار نفری برای جشنواره تئاتر کودک و نوجوان",
+   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/209250-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8-%D9%87%D8%B2%D8%A7%D8%B1-%D9%86%D9%81%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%DA%A9%D9%88%D8%AF%DA%A9-%D9%86%D9%88%D8%AC%D9%88%D8%A7%D9%86",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "id": "b31521601e8c",
    "title": "فیلم «باشو، غریبه کوچک»",
    "url": "https://tmoca.com/events/cinematheque/%d9%81%db%8c%d9%84%d9%85-%d8%a8%d8%a7%d8%b4%d9%88%d8%8c-%d8%ba%d8%b1%db%8c%d8%a8%d9%87-%da%a9%d9%88%da%86%da%a9/",
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "id": "aba985228cdc",
+   "title": "اکران فیلم ادیسه تماشاخانه هیلاج پنجشنبه ۱۹ آذر ۲۱:۳۰ ۳۵۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/odyssey10",
+   "source": "تیوال",
+   "kind": "other",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -1840,7 +1858,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "5d90398d30e7",
@@ -1885,7 +1903,7 @@
    "source": "تیوال",
    "kind": "workshop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-20"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "d96a8182b3fa",
@@ -1912,7 +1930,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "30e06e9d05a8",
@@ -2056,7 +2074,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "aa9f70a42cfb",
@@ -2173,7 +2191,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "e6a11076466e",
@@ -2461,7 +2479,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-12-05"
   },
   {
    "id": "d359a045fc6b",
@@ -3139,5 +3157,5 @@
    "last_seen": "2026-12-03"
   }
  ],
- "updated": "2026-12-05T14:48+00:00"
+ "updated": "2026-12-05T23:31+00:00"
 }
