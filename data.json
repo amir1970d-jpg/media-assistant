@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 16
+   "count": 17
   },
   {
    "name": "کارنامه",
@@ -47,20 +47,19 @@
    "name": "مجتمع فنی تهران - نیاوران",
    "url": "https://mftniavaran.com/department/culture-art/",
    "status": "ok",
-   "count": 9
+   "count": 8
   },
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
    "url": "https://mftzf.com/departments/هنر-و-سینما/عکاسی-و-تصویر-برداری",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='mftzf.com', port=443): Max retries exceeded with url: /departments/%D9%87%D9%86%D8%B1-%D9%88-%",
-   "count": 0
+   "status": "ok",
+   "count": 12
   },
   {
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 23
+   "count": 28
   },
   {
    "name": "ایسنا",
@@ -70,6 +69,114 @@
   }
  ],
  "items": [
+  {
+   "id": "f33038fa7291",
+   "title": "اکران و نقد فیلم می‌توانی همه‌چیز را ببینی - فیلم و گپ فیلم‌و‌گپ کوشک باغ هنر شنبه ۲۱ آذر ۱۷:۰۰ ۲۰۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/you.can.see.everything05",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "b0aa7b790c4b",
+   "title": "«سینماحقیقت» زیر ذره‌بین؛ از خاطره ملاقلی‌پور تا تیم ملی در آمریکا!",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209282-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%B2%DB%8C%D8%B1-%D8%B0%D8%B1%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D8%B2-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D9%85%D9%84%D8%A7%D9%82%D9%84%DB%8C-%D9%BE%D9%88%D8%B1-%D8%AA%D8%A7-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%AF%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "ad2c90cbe836",
+   "title": "نمایشنامه‌خوانی طومار شیخ شرزین ک: مجید شعاعی / ن: بهرام بیضایی پردیس سینمایی اکسین شمال - آمل یکشنبه ۲۲ تا ۲۴ آذر ۲۰:۰۰ ۳۰۰,۰۰۰ تومان خرید بلیت آمل",
+   "url": "https://www.tiwall.com/p/tomar",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "a67820f1af4c",
+   "title": "نمایش مستند «خون طلایی آمنه»",
+   "url": "https://tmoca.com/events/cinematheque/%d9%86%d9%85%d8%a7%db%8c%d8%b4-%d9%85%d8%b3%d8%aa%d9%86%d8%af-%d8%ae%d9%88%d9%86-%d8%b7%d9%84%d8%a7%db%8c%db%8c-%d8%a2%d9%85%d9%86%d9%87/",
+   "source": "موزه هنرهای معاصر تهران",
+   "kind": "exhibition",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "9a3e953e7315",
+   "title": "تمدید فراخوان نوزدهمین جشنواره تجسمی فجر تا ٢۴ آذر",
+   "url": "https://honaronline.ir/بخش-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-4/209276-%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%D9%86%D9%88%D8%B2%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-%D9%81%D8%AC%D8%B1-%D8%AA%D8%A7-%D8%A2%D8%B0%D8%B1",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "8b7b39d47123",
+   "title": "شرط تازه حضور ناشران در نمایشگاه کتاب تهران",
+   "url": "https://honaronline.ir/بخش-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-8/209278-%D8%B4%D8%B1%D8%B7-%D8%AA%D8%A7%D8%B2%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%A7%D8%B4%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+   "source": "هنرآنلاین",
+   "kind": "exhibition",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "6155ca3ce9eb",
+   "title": "کدام کارگردان فیلم ناتمام علی حاتمی را با هوش مصنوعی می‌سازد؟",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209270-%DA%A9%D8%AF%D8%A7%D9%85-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%81%DB%8C%D9%84%D9%85-%D9%86%D8%A7%D8%AA%D9%85%D8%A7%D9%85-%D8%B9%D9%84%DB%8C-%D8%AD%D8%A7%D8%AA%D9%85%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%DB%8C-%D8%B3%D8%A7%D8%B2%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "511eca1da33d",
+   "title": "بازخوانی فیلمی با بازی داوود رشیدی   و بهروز وثوقی در بزرگداشت جلال مقدم",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209285-%D8%A8%D8%A7%D8%B2%D8%AE%D9%88%D8%A7%D9%86%DB%8C-%D9%81%DB%8C%D9%84%D9%85%DB%8C-%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AF%D8%A7%D9%88%D9%88%D8%AF-%D8%B1%D8%B4%DB%8C%D8%AF%DB%8C-%D8%A8%D9%87%D8%B1%D9%88%D8%B2-%D9%88%D8%AB%D9%88%D9%82%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AF%D8%A7%D8%B4%D8%AA-%D8%AC%D9%84%D8%A7%D9%84-%D9%85%D9%82%D8%AF%D9%85",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "384a12cae08a",
+   "title": "نمایش مستند حبیب احمدزاده در سینماتک موزه هنرهای معاصر تهران",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209286-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AD%D8%A8%DB%8C%D8%A8-%D8%A7%D8%AD%D9%85%D8%AF%D8%B2%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AA%DA%A9-%D9%85%D9%88%D8%B2%D9%87-%D9%87%D9%86%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "19c3272f4851",
+   "title": "نیکی کریمی در ۵۵ سالگی فارغ‌التحصیل شد + عکس",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209277-%D9%86%DB%8C%DA%A9%DB%8C-%DA%A9%D8%B1%DB%8C%D9%85%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84%DA%AF%DB%8C-%D9%81%D8%A7%D8%B1%D8%BA-%D8%A7%D9%84%D8%AA%D8%AD%D8%B5%DB%8C%D9%84-%D8%B4%D8%AF-%D8%B9%DA%A9%D8%B3",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "0ef2f6b9d973",
+   "title": "اکران فیلم می توانی همه چیز را ببینی شهرکتاب الهیه جمعه ۲۰ آذر ۱۷:۰۰ ۵۰۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/you.can.see.everything04",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "0e0511a69080",
+   "title": "اکران فیلم فیورد خانه هنرمندان ایران- تالار استاد ناصری جمعه ۲۰ آذر ۱۷:۰۰ ۱۴۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/fjord03",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
   {
    "id": "dc28da598786",
    "title": "نمایشنامه‌خوانی جعبه منعکس ن و ک: عرشیا صدری تماشاخانه سیمرغ - بنیاد بیدل دهلوی جمعه ۲۰ آذر ۱۶:۳۰ ۳۲۰,۰۰۰ تومان خرید بلیت",
@@ -3095,5 +3202,5 @@
    "last_seen": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T04:31+00:00"
+ "updated": "2026-12-06T14:47+00:00"
 }
