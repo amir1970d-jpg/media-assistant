@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 17
+   "count": 19
   },
   {
    "name": "کارنامه",
@@ -41,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 36
+   "count": 38
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 28
+   "count": 27
   },
   {
    "name": "ایسنا",
@@ -120,6 +120,15 @@
    "url": "https://honaronline.ir/بخش-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-8/209278-%D8%B4%D8%B1%D8%B7-%D8%AA%D8%A7%D8%B2%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%A7%D8%B4%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
    "source": "هنرآنلاین",
    "kind": "exhibition",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "6b9e552e0727",
+   "title": "جنگ یلدایی سگ‌های نگهبان با حضور رومی و مهمون‌های ویژه یلدا پردیس سینمایی شمیران - سالن پنج (قرمز) جمعه ۲۰ آذر ۱۵:۳۰ ۸۰۰,۰۰۰ تا ۳۵۰,۰۰۰ تومان خرید بلیت ٪۲۰",
+   "url": "https://www.tiwall.com/p/shabeyalda10",
+   "source": "تیوال",
+   "kind": "other",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06"
   },
@@ -2254,7 +2263,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "c9c333f67519",
@@ -2326,7 +2335,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "5eb6b12d0d9f",
@@ -2344,7 +2353,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "3f6dfa6db91c",
@@ -3202,5 +3211,5 @@
    "last_seen": "2026-12-03"
   }
  ],
- "updated": "2026-12-06T14:47+00:00"
+ "updated": "2026-12-06T23:41+00:00"
 }
