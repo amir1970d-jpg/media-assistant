@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 1
+   "count": 2
   },
   {
    "name": "کارنامه",
@@ -41,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 36
+   "count": 34
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 29
+   "count": 31
   },
   {
    "name": "ایسنا",
@@ -69,6 +69,60 @@
   }
  ],
  "items": [
+  {
+   "id": "e809be15c95a",
+   "title": "«حراج پایان فصل» سینماها شروع شد!",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209337-%D8%AD%D8%B1%D8%A7%D8%AC-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%81%D8%B5%D9%84-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D9%87%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "ae522e140b94",
+   "title": "نمایش ۴۸ مستند در اولین روز جشنواره «سینماحقیقت۲۰»",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209341-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AF%D8%B1-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "ad42ff93ea98",
+   "title": "معرفی جایزه «پوستر برگزیده» در نخستین جشنواره سراسری تئاتر «دارا رُخ»",
+   "url": "https://www.tiwall.com/news/dararokh.fest5",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "a1321538d8eb",
+   "title": "کلاه‌های تاجیکی بر سر بازیگران «پایتخت» + عکس",
+   "url": "https://honaronline.ir/بخش-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86-28/209340-%DA%A9%D9%84%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AA%D8%A7%D8%AC%DB%8C%DA%A9%DB%8C-%D8%A8%D8%B1-%D8%B3%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C%DA%AF%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D8%B9%DA%A9%D8%B3",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "9935ba8d24d8",
+   "title": "«از سکوی سرخ»؛ مستندی که با زبان ادبیات سخن می‌گوید",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209345-%D8%A7%D8%B2-%D8%B3%DA%A9%D9%88%DB%8C-%D8%B3%D8%B1%D8%AE-%D9%85%D8%B3%D8%AA%D9%86%D8%AF%DB%8C-%DA%A9%D9%87-%D8%A8%D8%A7-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-%D8%B3%D8%AE%D9%86-%D9%85%DB%8C-%DA%AF%D9%88%DB%8C%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "93bed99af9ab",
+   "title": "برگزاری سه آئین نکوداشت و پیام رئیس سازمان سینمایی به «سینماحقیقت»",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209343-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%B3%D9%87-%D8%A2%D8%A6%DB%8C%D9%86-%D9%86%DA%A9%D9%88%D8%AF%D8%A7%D8%B4%D8%AA-%D9%BE%DB%8C%D8%A7%D9%85-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
   {
    "id": "f48c0dd0be87",
    "title": "معرفی ۷ مستند ایرانی بخش بین‌الملل «سینماحقیقت»",
@@ -2164,7 +2218,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "bc1ccc1a3c76",
@@ -3256,5 +3310,5 @@
    "last_seen": "2026-12-03"
   }
  ],
- "updated": "2026-12-09T02:57+00:00"
+ "updated": "2026-12-09T19:32+00:00"
 }
