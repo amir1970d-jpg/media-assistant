@@ -41,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 36
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -1822,61 +1822,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "id": "f5cde8f5825a",
-   "title": "نخستین نمایشگاه لوازم و صنایع هنرهای تجسمی افتتاح شد",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-4/208879-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%84%D9%88%D8%A7%D8%B2%D9%85-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%87%D9%86%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B4%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "exhibition",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-11-10"
-  },
-  {
-   "id": "dde325506524",
-   "title": "قدردانی از برگزیدگان «شاهنامه‌خوانی» در جشنواره موسیقی نواحی",
-   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/208882-%D9%82%D8%AF%D8%B1%D8%AF%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%B1%DA%AF%D8%B2%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%B4%D8%A7%D9%87%D9%86%D8%A7%D9%85%D9%87-%D8%AE%D9%88%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D9%86%D9%88%D8%A7%D8%AD%DB%8C",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-11-10"
-  },
-  {
-   "id": "d1bcdd195f34",
-   "title": "اکران مستندهای منتخب «سینماحقیقت» در ۳۰ استان",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208871-%D8%A7%DA%A9%D8%B1%D8%A7%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-11-10"
-  },
-  {
-   "id": "8dbb03b37c11",
-   "title": "اکران آنلاین مستند «درس انار»؛ قصه جوانی که جای دیگران امتحان می‌دهد!",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208878-%D8%A7%DA%A9%D8%B1%D8%A7%D9%86-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AF%D8%B1%D8%B3-%D8%A7%D9%86%D8%A7%D8%B1-%D9%82%D8%B5%D9%87-%D8%AC%D9%88%D8%A7%D9%86%DB%8C-%DA%A9%D9%87-%D8%AC%D8%A7%DB%8C-%D8%AF%DB%8C%DA%AF%D8%B1%D8%A7%D9%86-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D9%85%DB%8C-%D8%AF%D9%87%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-11-10"
-  },
-  {
-   "id": "25b2c1694905",
-   "title": "کدام فیلمنامه ها پروانه ساخت گرفتند؟",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208868-%DA%A9%D8%AF%D8%A7%D9%85-%D9%81%DB%8C%D9%84%D9%85%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%B3%D8%A7%D8%AE%D8%AA-%DA%AF%D8%B1%D9%81%D8%AA%D9%86%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-11-10"
-  },
-  {
-   "id": "15a3354f43ec",
-   "title": "«سینما، لوکیشن، شخصیت» در مرحله تدوین",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208869-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D9%84%D9%88%DA%A9%DB%8C%D8%B4%D9%86-%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA-%D8%AF%D8%B1-%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D8%AA%D8%AF%D9%88%DB%8C%D9%86",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-11-10"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "06e78671e91d",
@@ -1933,15 +1879,6 @@
    "last_seen": "2026-11-11"
   },
   {
-   "id": "461c6e679ab2",
-   "title": "نمایش مستند «واهگ»",
-   "url": "https://tmoca.com/events/cinematheque/cinematheque-4/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-11-03",
-   "last_seen": "2026-11-10"
-  },
-  {
    "id": "f66f37e01e54",
    "title": "نمایشگاه «جست‌وجوی ایران»",
    "url": "https://tmoca.com/exhibitions/in-search-of-iran/",
@@ -1985,15 +1922,6 @@
    "kind": "workshop",
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-06"
-  },
-  {
-   "id": "4d249fe30f10",
-   "title": "نمایش مستند «عمق میدان» در سینماتک موزه هنرهای معاصر تهران",
-   "url": "https://tmoca.com/events/cinematheque/%d9%86%d9%85%d8%a7%db%8c%d8%b4-%d9%85%d8%b3%d8%aa%d9%86%d8%af-%d8%b9%d9%85%d9%82-%d9%85%db%8c%d8%af%d8%a7%d9%86-%d8%af%d8%b1-%d8%b3%db%8c%d9%86%d9%85%d8%a7%d8%aa%da%a9-%d9%85%d9%88%d8%b2/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-10-25",
-   "last_seen": "2026-11-10"
   },
   {
    "id": "06e4c7315dc7",
@@ -2065,7 +1993,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "fdb61c89afa0",
@@ -2281,7 +2209,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "8994a1317086",
@@ -2641,7 +2569,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "d3ef929d42cc",
@@ -3271,7 +3199,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "104632505d1c",
@@ -3328,5 +3256,5 @@
    "last_seen": "2026-12-03"
   }
  ],
- "updated": "2026-12-08T17:19+00:00"
+ "updated": "2026-12-09T02:57+00:00"
 }
