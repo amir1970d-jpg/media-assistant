@@ -41,13 +41,13 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 38
+   "count": 37
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
    "url": "https://mftniavaran.com/department/culture-art/",
    "status": "ok",
-   "count": 8
+   "count": 7
   },
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 29
+   "count": 30
   },
   {
    "name": "ایسنا",
@@ -580,7 +580,7 @@
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ddb1ccbddb59",
@@ -1834,51 +1834,6 @@
    "last_seen": "2026-11-13"
   },
   {
-   "id": "c48f11e12aa3",
-   "title": "حمیدرضا بیدقی مدیر هنری جشنواره «سینماحقیقت» شد",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208904-%D8%AD%D9%85%DB%8C%D8%AF%D8%B1%D8%B6%D8%A7-%D8%A8%DB%8C%D8%AF%D9%82%DB%8C-%D9%85%D8%AF%DB%8C%D8%B1-%D9%87%D9%86%D8%B1%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%B4%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12"
-  },
-  {
-   "id": "b10f33379b37",
-   "title": "معرفی نامزدهای بخش مسابقه «تئاتر صحنه‌ای»جشنواره تئاتر مقاومت",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/208902-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%86%D8%A7%D9%85%D8%B2%D8%AF%D9%87%D8%A7%DB%8C-%D8%A8%D8%AE%D8%B4-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D8%B5%D8%AD%D9%86%D9%87-%D8%A7%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12"
-  },
-  {
-   "id": "990f44765b41",
-   "title": "انتشار فراخوان چهل‌ و پنجمین جشنواره ملی فیلم فجر",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208899-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%DA%86%D9%87%D9%84-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%84%DB%8C-%D9%81%DB%8C%D9%84%D9%85-%D9%81%D8%AC%D8%B1",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12"
-  },
-  {
-   "id": "90da887f2e5b",
-   "title": "همراه با فیلم‌های آخر هفته تلویزیون؛ از «اشک هور» تا «آوای وحش»",
-   "url": "https://honaronline.ir/بخش-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86-28/208898-%D9%87%D9%85%D8%B1%D8%A7%D9%87-%D8%A8%D8%A7-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7%DB%8C-%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86-%D8%A7%D8%B2-%D8%A7%D8%B4%DA%A9-%D9%87%D9%88%D8%B1-%D8%AA%D8%A7-%D8%A2%D9%88%D8%A7%DB%8C-%D9%88%D8%AD%D8%B4",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12"
-  },
-  {
-   "id": "0871e9b8c366",
-   "title": "پارک چان‌ووک خشن‌ترین فیلمش را می‌سازد",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208903-%D9%BE%D8%A7%D8%B1%DA%A9-%DA%86%D8%A7%D9%86-%D9%88%D9%88%DA%A9-%D8%AE%D8%B4%D9%86-%D8%AA%D8%B1%DB%8C%D9%86-%D9%81%DB%8C%D9%84%D9%85%D8%B4-%D8%B1%D8%A7-%D9%85%DB%8C-%D8%B3%D8%A7%D8%B2%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12"
-  },
-  {
    "id": "0363718406b9",
    "title": "استراتژی کسب و کار چیست؟ مراحل تدوین استراتژی موفق",
    "url": "https://mftzf.com/Blog/%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%da%98%db%8c-%da%a9%d8%b3%d8%a8-%d9%88-%da%a9%d8%a7%d8%b1-%da%86%db%8c%d8%b3%d8%aa",
@@ -1993,7 +1948,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "01f060121eb6",
@@ -2029,7 +1984,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "35760f7a8f19",
@@ -2191,7 +2146,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "e997d714fd16",
@@ -2236,7 +2191,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "a315b03db217",
@@ -2254,7 +2209,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "9c838715f51b",
@@ -2308,7 +2263,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "33d1ced9734b",
@@ -2776,7 +2731,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "a4738552cdda",
@@ -3091,7 +3046,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "3e7982f2d33c",
@@ -3164,15 +3119,6 @@
    "kind": "news",
    "first_seen": "2026-10-08",
    "last_seen": "2026-12-10"
-  },
-  {
-   "id": "2ba6230725aa",
-   "title": "مقایسه عکاسی صنعتی و تبلیغاتی (معرفی و بررسی کامل)",
-   "url": "https://mftniavaran.com/article/commercial-vs-advertising-photography/",
-   "source": "مجتمع فنی تهران - نیاوران",
-   "kind": "workshop",
-   "first_seen": "2026-10-08",
-   "last_seen": "2026-11-12"
   },
   {
    "id": "28b7fb8f5032",
@@ -3310,5 +3256,5 @@
    "last_seen": "2026-12-10"
   }
  ],
- "updated": "2026-12-10T11:46+00:00"
+ "updated": "2026-12-11T04:53+00:00"
 }
