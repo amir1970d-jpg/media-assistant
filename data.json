@@ -3,8 +3,9 @@
   {
    "name": "تیوال",
    "url": "https://www.tiwall.com",
-   "status": "ok",
-   "count": 1
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='www.tiwall.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<H",
+   "count": 0
   },
   {
    "name": "کارنامه",
@@ -41,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 35
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -59,16 +60,71 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 30
+   "count": 31
   },
   {
    "name": "ایسنا",
    "url": "https://www.isna.ir",
-   "status": "ok",
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='www.isna.ir', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTP",
    "count": 0
   }
  ],
  "items": [
+  {
+   "id": "de047318c75f",
+   "title": "پس از سال‌ها بلاتکلیفی فیلم «بروس لی» ساخته می‌شود",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209359-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B3%D8%A7%D9%84-%D9%87%D8%A7-%D8%A8%D9%84%D8%A7%D8%AA%DA%A9%D9%84%DB%8C%D9%81%DB%8C-%D9%81%DB%8C%D9%84%D9%85-%D8%A8%D8%B1%D9%88%D8%B3-%D9%84%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA%D9%87-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "cc2fd6de0af0",
+   "title": "پوستر مستند «عقل سرخ» منتشر شد؛ رونمایی از تیزر",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209363-%D9%BE%D9%88%D8%B3%D8%AA%D8%B1-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%B9%D9%82%D9%84-%D8%B3%D8%B1%D8%AE-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D8%AA%DB%8C%D8%B2%D8%B1",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "9c4cb3197fa1",
+   "title": "در دومین روز جشنواره موسیقی جوان چه آثاری اجرا می‌شوند؟",
+   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209357-%D8%AF%D8%B1-%D8%AF%D9%88%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%DA%86%D9%87-%D8%A2%D8%AB%D8%A7%D8%B1%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "76ae6fee40ac",
+   "title": "بزرگداشت صدای مقاومت در «سینماحقیقت»؛ برنامه روز سوم اعلام شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209356-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AF%D8%A7%D8%B4%D8%AA-%D8%B5%D8%AF%D8%A7%DB%8C-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%D8%AF%D8%B1-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%B1%D9%88%D8%B2-%D8%B3%D9%88%D9%85-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "4a93c509cf34",
+   "title": "استراتژی کسب و کار چیست؟ مراحل تدوین استراتژی موفق",
+   "url": "https://mftzf.com/Blog/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C-%DA%A9%D8%B3%D8%A8-%D9%88-%DA%A9%D8%A7%D8%B1-%DA%86%DB%8C%D8%B3%D8%AA",
+   "source": "مجتمع فنی تهران - زعفرانیه",
+   "kind": "workshop",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "13f1580fe85b",
+   "title": "توضیحات فیلم‌نت درباره توقیف سریال «یل»",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209360-%D8%AA%D9%88%D8%B6%DB%8C%D8%AD%D8%A7%D8%AA-%D9%81%DB%8C%D9%84%D9%85-%D9%86%D8%AA-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D9%88%D9%82%DB%8C%D9%81-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%DB%8C%D9%84",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
   {
    "id": "8b3c0caaac8e",
    "title": "پیام وزیر ارشاد به جشنواره جوان؛ از هویت فرهنگی تا شکوفایی استعدادها",
@@ -2029,7 +2085,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "a50a78f652df",
@@ -2137,7 +2193,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "5149ea0f8b9c",
@@ -2155,7 +2211,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "c8af11b0e18a",
@@ -2335,7 +2391,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "a8d4e7cfb735",
@@ -2380,7 +2436,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "7557d58cc84a",
@@ -2398,7 +2454,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "4eb3dcc28e8e",
@@ -3256,5 +3312,5 @@
    "last_seen": "2026-12-10"
   }
  ],
- "updated": "2026-12-11T04:53+00:00"
+ "updated": "2026-12-11T22:34+00:00"
 }
