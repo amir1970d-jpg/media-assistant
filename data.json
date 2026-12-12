@@ -3,9 +3,8 @@
   {
    "name": "تیوال",
    "url": "https://www.tiwall.com",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='www.tiwall.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<H",
-   "count": 0
+   "status": "ok",
+   "count": 1
   },
   {
    "name": "کارنامه",
@@ -42,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 35
+   "count": 41
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -60,17 +59,61 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 31
+   "count": 32
   },
   {
    "name": "ایسنا",
    "url": "https://www.isna.ir",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='www.isna.ir', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTP",
+   "status": "ok",
    "count": 0
   }
  ],
  "items": [
+  {
+   "id": "eab9585b0bf3",
+   "title": "نمایش «یازده و یازده» به نویسندگی و کارگردانی مبینا صالحی، از ۲۳ آذرماه هر شب ساعت ۲۱:۳۰ در پلتفرم کاخ هنر روی صحنه می‌رود.",
+   "url": "https://www.tiwall.com/news/yazdah2.ejra",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "56f5b0094ae9",
+   "title": "فروش ۷۳ میلیاردی سینمای ایران در هفته‌ای که‌ گذشت",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209374-%D9%81%D8%B1%D9%88%D8%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%DB%8C-%DA%A9%D9%87-%DA%AF%D8%B0%D8%B4%D8%AA",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "351e1eca45d9",
+   "title": "اشتباه کردم از قصه‌های ابراهیم گلستان فیلم نساختم",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209369-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%DA%A9%D8%B1%D8%AF%D9%85-%D8%A7%D8%B2-%D9%82%D8%B5%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D9%81%DB%8C%D9%84%D9%85-%D9%86%D8%B3%D8%A7%D8%AE%D8%AA%D9%85",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "324e2eb82e2d",
+   "title": "برنامه چهارمین روز «سینماحقیقت» اعلام شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209377-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "id": "2ec0a28fed10",
+   "title": "جشنواره پانتومیم زنجان روی دیگری از سکه این هنر را به نمایش گذاشت",
+   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/209366-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%BE%D8%A7%D9%86%D8%AA%D9%88%D9%85%DB%8C%D9%85-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%D8%B1%D9%88%DB%8C-%D8%AF%DB%8C%DA%AF%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B3%DA%A9%D9%87-%D8%A7%DB%8C%D9%86-%D9%87%D9%86%D8%B1-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
   {
    "id": "de047318c75f",
    "title": "پس از سال‌ها بلاتکلیفی فیلم «بروس لی» ساخته می‌شود",
@@ -555,7 +598,7 @@
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "aba985228cdc",
@@ -1689,7 +1732,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "f99dac9e4bc1",
@@ -1716,7 +1759,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "de31e14e25e8",
@@ -1734,7 +1777,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "d23286d7e737",
@@ -1788,7 +1831,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "73894912f344",
@@ -1815,7 +1858,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "62159a0b58f5",
@@ -1860,7 +1903,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "06db1c997fd1",
@@ -1869,25 +1912,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-05"
-  },
-  {
-   "id": "d3b64b849930",
-   "title": "«پرواز ۶۵۵» ده‌نمکی به تدوین رسید",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208909-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D8%AF%D9%87-%D9%86%D9%85%DA%A9%DB%8C-%D8%A8%D9%87-%D8%AA%D8%AF%D9%88%DB%8C%D9%86-%D8%B1%D8%B3%DB%8C%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-11-13"
-  },
-  {
-   "id": "8f4f88d6760d",
-   "title": "ماجرای حضور سفیر فرانسه در خانه سینما چه بود؟",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208907-%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%B3%D9%81%DB%8C%D8%B1-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87-%D8%AF%D8%B1-%D8%AE%D8%A7%D9%86%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%DA%86%D9%87-%D8%A8%D9%88%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-11-13"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "0363718406b9",
@@ -2022,7 +2047,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "89ec57a9a1fd",
@@ -2310,7 +2335,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "43602ce572cd",
@@ -2328,7 +2353,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "314176bbe747",
@@ -2472,7 +2497,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "122a374f174f",
@@ -2670,7 +2695,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "c8409a24fa5d",
@@ -2706,7 +2731,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "b5f0fb571e1e",
@@ -3312,5 +3337,5 @@
    "last_seen": "2026-12-10"
   }
  ],
- "updated": "2026-12-11T22:34+00:00"
+ "updated": "2026-12-12T12:40+00:00"
 }
