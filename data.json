@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 1
+   "count": 2
   },
   {
    "name": "کارنامه",
@@ -41,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 41
+   "count": 38
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 32
+   "count": 30
   },
   {
    "name": "ایسنا",
@@ -69,6 +69,24 @@
   }
  ],
  "items": [
+  {
+   "id": "606e97916a4a",
+   "title": "دعوت ویژه دبیر جشنواره موسیقی جوان برای آغاز عملیات جستجو!",
+   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209380-%D8%AF%D8%B9%D9%88%D8%AA-%D9%88%DB%8C%DA%98%D9%87-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D8%AC%D8%B3%D8%AA%D8%AC%D9%88",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "id": "186d3e317ad5",
+   "title": "رونمایی از کتاب «کارگردانی تئاتر عروسکی در عصر چندرسانه‌ای» در خانه تمرین شمس",
+   "url": "https://www.tiwall.com/news/aroosakii",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
   {
    "id": "eab9585b0bf3",
    "title": "نمایش «یازده و یازده» به نویسندگی و کارگردانی مبینا صالحی، از ۲۳ آذرماه هر شب ساعت ۲۱:۳۰ در پلتفرم کاخ هنر روی صحنه می‌رود.",
@@ -490,7 +508,7 @@
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-13"
   },
   {
    "id": "9a3e953e7315",
@@ -1735,24 +1753,6 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "f99dac9e4bc1",
-   "title": "برنده بهترین مستند جشنواره فیلم کوتاه تهران «قصه روز شنبه» را ساخت",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208925-%D8%A8%D8%B1%D9%86%D8%AF%D9%87-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%81%DB%8C%D9%84%D9%85-%DA%A9%D9%88%D8%AA%D8%A7%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%82%D8%B5%D9%87-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%B1%D8%A7-%D8%B3%D8%A7%D8%AE%D8%AA",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
-  },
-  {
-   "id": "e44bf849f912",
-   "title": "آموزش دوره پریمیر (تدوین فیلم)",
-   "url": "https://mftniavaran.com/class/pr1/",
-   "source": "مجتمع فنی تهران - نیاوران",
-   "kind": "workshop",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
-  },
-  {
    "id": "dfdcca9bf363",
    "title": "عکاسی دیجیتال (آنلاین)",
    "url": "https://mftniavaran.com/class/anakkasi/",
@@ -1760,15 +1760,6 @@
    "kind": "workshop",
    "first_seen": "2026-11-14",
    "last_seen": "2026-12-12"
-  },
-  {
-   "id": "de31e14e25e8",
-   "title": "مستند بازیگر مشهور پس از حکومیت  تجاوز",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208922-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%AF%D8%B1-%D9%85%D8%B4%D9%87%D9%88%D8%B1-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
   },
   {
    "id": "da87162d77ac",
@@ -1780,51 +1771,6 @@
    "last_seen": "2026-12-12"
   },
   {
-   "id": "d23286d7e737",
-   "title": "معرفی مدیران جشنواره تئاتر فجر",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/208916-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%81%D8%AC%D8%B1",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
-  },
-  {
-   "id": "c0c4931662ed",
-   "title": "صدرنشینی «بورسیه» تداوم یافت؛ فروش ۵۰ میلیاردی سینما در هفته گذشته",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208912-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%A8%D9%88%D8%B1%D8%B3%DB%8C%D9%87-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%DB%8C%D8%A7%D9%81%D8%AA-%D9%81%D8%B1%D9%88%D8%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
-  },
-  {
-   "id": "b7dc607bcc9a",
-   "title": "روایت حدیث کساء به خط نسخ در نمایشگاه «کلک مستوران»",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-4/208917-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D8%AD%D8%AF%DB%8C%D8%AB-%DA%A9%D8%B3%D8%A7%D8%A1-%D8%A8%D9%87-%D8%AE%D8%B7-%D9%86%D8%B3%D8%AE-%D8%AF%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%A9%D9%84%DA%A9-%D9%85%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86",
-   "source": "هنرآنلاین",
-   "kind": "exhibition",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
-  },
-  {
-   "id": "a9d6e0a17dd0",
-   "title": "دومین نشست تخصصی نمایشگاه «جست‌وجوی ایران»",
-   "url": "https://tmoca.com/news/%d8%af%d9%88%d9%85%db%8c%d9%86-%d9%86%d8%b4%d8%b3%d8%aa-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d9%86%d9%85%d8%a7%db%8c%d8%b4%da%af%d8%a7%d9%87-%d8%ac%d8%b3%d8%aa%d9%88%d8%ac%d9%88%db%8c-%d8%a7/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
-  },
-  {
-   "id": "9ebb00ea5152",
-   "title": "نشست اول تحلیلی نمایشگاه «جست و جوی ایران»",
-   "url": "https://tmoca.com/news/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d9%86%d8%b4%d8%b3%d8%aa-%d8%a7%d9%88%d9%84-%d8%aa%d8%ad%d9%84%db%8c%d9%84%db%8c-%d9%86%d9%85%d8%a7%db%8c%d8%b4%da%af%d8%a7%d9%87/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
-  },
-  {
    "id": "8d5317842a36",
    "title": "دوره کارگردانی سینما",
    "url": "https://mftniavaran.com/class/director1/",
@@ -1832,24 +1778,6 @@
    "kind": "workshop",
    "first_seen": "2026-11-14",
    "last_seen": "2026-12-12"
-  },
-  {
-   "id": "73894912f344",
-   "title": "فیلم «ای ایران»",
-   "url": "https://tmoca.com/events/cinematheque/%d9%81%db%8c%d9%84%d9%85-%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
-  },
-  {
-   "id": "682ef8196493",
-   "title": "مستندهای کوتاه «سینماحقیقت» اعلام شدند؛ حضور فیلم‌هایی از ۲۲ کشور",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208921-%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D8%AA%D8%A7%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF%D9%86%D8%AF-%D8%AD%D8%B6%D9%88%D8%B1-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%DA%A9%D8%B4%D9%88%D8%B1",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
   },
   {
    "id": "6829514a36d4",
@@ -1870,15 +1798,6 @@
    "last_seen": "2026-12-05"
   },
   {
-   "id": "4aad48e121e4",
-   "title": "بازیگران فیلم «پاکوتا» معرفی شدند",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208923-%D8%A8%D8%A7%D8%B2%DB%8C%DA%AF%D8%B1%D8%A7%D9%86-%D9%81%DB%8C%D9%84%D9%85-%D9%BE%D8%A7%DA%A9%D9%88%D8%AA%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
-  },
-  {
    "id": "29fc9d7f959d",
    "title": "فیلم برداری با موبایل",
    "url": "https://mftniavaran.com/class/3000/",
@@ -1886,15 +1805,6 @@
    "kind": "workshop",
    "first_seen": "2026-11-14",
    "last_seen": "2026-12-05"
-  },
-  {
-   "id": "170c41e94ac3",
-   "title": "برنامه نمایش آثار جشنواره «آب به قیمت جان» اعلام شد",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/208920-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%A2%D8%A8-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%D8%A7%D9%86-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-14"
   },
   {
    "id": "0a8a38764ce2",
@@ -1960,24 +1870,6 @@
    "last_seen": "2026-11-27"
   },
   {
-   "id": "3c0060a8de88",
-   "title": "نمایش مستند«باد صبا»",
-   "url": "https://tmoca.com/events/cinematheque/%d8%a8%d8%a7%d8%af-%d8%b5%d8%a8%d8%a7/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-14"
-  },
-  {
-   "id": "f66f37e01e54",
-   "title": "نمایشگاه «جست‌وجوی ایران»",
-   "url": "https://tmoca.com/exhibitions/in-search-of-iran/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-10-31",
-   "last_seen": "2026-11-14"
-  },
-  {
    "id": "495cb333685e",
    "title": "نمایش لبخندم رفت ن و ک: مجتبی ترکمان تماشاخانه هیلاج - کارگاه نمایش ۰۷ تا ۲۲ آبان ۱۹:۳۰ ۲۰۰,۰۰۰ تومان خرید بلیت",
    "url": "https://www.tiwall.com/p/labkhand3",
@@ -2011,7 +1903,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-13"
   },
   {
    "id": "06e4c7315dc7",
@@ -2362,7 +2254,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-13"
   },
   {
    "id": "2a5839e9ae00",
@@ -2470,7 +2362,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-13"
   },
   {
    "id": "5eb6b12d0d9f",
@@ -2488,7 +2380,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-13"
   },
   {
    "id": "3f6dfa6db91c",
@@ -2551,7 +2443,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-13"
   },
   {
    "id": "f47f5acdbdbd",
@@ -3337,5 +3229,5 @@
    "last_seen": "2026-12-10"
   }
  ],
- "updated": "2026-12-12T12:40+00:00"
+ "updated": "2026-12-13T07:08+00:00"
 }
