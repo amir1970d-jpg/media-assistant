@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 2
+   "count": 1
   },
   {
    "name": "کارنامه",
@@ -35,13 +35,13 @@
    "name": "باشگاه عکاسان جوان",
    "url": "https://yphc.ir",
    "status": "ok",
-   "count": 22
+   "count": 0
   },
   {
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 38
+   "count": 36
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 30
+   "count": 35
   },
   {
    "name": "ایسنا",
@@ -69,6 +69,78 @@
   }
  ],
  "items": [
+  {
+   "id": "b2d7a90dfc06",
+   "title": "فلاحی‌پور رفت و فیلم زندگی‌اش را ندید!",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209393-%D9%81%D9%84%D8%A7%D8%AD%DB%8C-%D9%BE%D9%88%D8%B1-%D8%B1%D9%81%D8%AA-%D9%81%DB%8C%D9%84%D9%85-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%A7%D8%B4-%D8%B1%D8%A7-%D9%86%D8%AF%DB%8C%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "93463de95839",
+   "title": "معرفی داوران ۳ رشته نوزدهمین جشنواره تجسمی فجر",
+   "url": "https://honaronline.ir/بخش-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-4/209399-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D8%B1%D8%B4%D8%AA%D9%87-%D9%86%D9%88%D8%B2%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-%D9%81%D8%AC%D8%B1",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "890b6661e121",
+   "title": "الناز ملک و مصطفی زمانی به سینما می‌آیند",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209395-%D8%A7%D9%84%D9%86%D8%A7%D8%B2-%D9%85%D9%84%DA%A9-%D9%85%D8%B5%D8%B7%D9%81%DB%8C-%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D9%85%DB%8C-%D8%A2%DB%8C%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "80408cc15d87",
+   "title": "نوشتن فیلمنامه «پسران بد ۵» با هوش مصنوعی",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209388-%D9%86%D9%88%D8%B4%D8%AA%D9%86-%D9%81%DB%8C%D9%84%D9%85%D9%86%D8%A7%D9%85%D9%87-%D9%BE%D8%B3%D8%B1%D8%A7%D9%86-%D8%A8%D8%AF-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "7fcc2f729ec7",
+   "title": "«عقل سرخ» پرمخاطب‌ترین مستند روز چهارم «سینماحقیقت» شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209385-%D8%B9%D9%82%D9%84-%D8%B3%D8%B1%D8%AE-%D9%BE%D8%B1%D9%85%D8%AE%D8%A7%D8%B7%D8%A8-%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%B1%D9%88%D8%B2-%DA%86%D9%87%D8%A7%D8%B1%D9%85-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "08ccd67d656f",
+   "title": "آغاز رقابت در بخش «موسیقی ایرانی» جشنواره موسیقی جوان",
+   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209389-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%AF%D8%B1-%D8%A8%D8%AE%D8%B4-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AC%D9%88%D8%A7%D9%86",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "08257f917ad5",
+   "title": "بدترین فیلم‌های سال ۲۰۲۶ با حضور همسر ترامپ",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209394-%D8%A8%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D9%84-%D8%A8%D8%A7-%D8%AD%D8%B6%D9%88%D8%B1-%D9%87%D9%85%D8%B3%D8%B1-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "06328c265664",
+   "title": "فیلمساز ترکیه‌ای: می‌خواهیم ماجرای میناب را به دنیا نشان دهیم",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209386-%D9%81%DB%8C%D9%84%D9%85%D8%B3%D8%A7%D8%B2-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%A7%DB%8C-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85-%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AF%D9%86%DB%8C%D8%A7-%D9%86%D8%B4%D8%A7%D9%86-%D8%AF%D9%87%DB%8C%D9%85",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
   {
    "id": "606e97916a4a",
    "title": "دعوت ویژه دبیر جشنواره موسیقی جوان برای آغاز عملیات جستجو!",
@@ -427,7 +499,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "b96c681ac72c",
@@ -985,7 +1057,7 @@
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "d92403886cbe",
@@ -1663,87 +1735,6 @@
    "last_seen": "2026-11-16"
   },
   {
-   "id": "fcbbd3efdf91",
-   "title": "نمایش مادرم زری سر زا رفت ک: مجتبی حسینی قیری / ن: محمود خرم آزادی بلک باکس سالن سینما - خنج چهارشنبه ۲۷ آبان تا ۰۱ آذر ۲۰:۰۰ ۳۰۰,۰۰۰ تومان خرید بلیت خنج",
-   "url": "https://www.tiwall.com/p/mymother3",
-   "source": "تیوال",
-   "kind": "other",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15"
-  },
-  {
-   "id": "f310b2f99d1e",
-   "title": "نمایش «نقش زن» به کارگردانی مهتاب باجلان، از روز چهارشنبه ۲۷ آبان‌ماه اجراهای خود را در بوتیک هنر ایران آغاز می‌کند.",
-   "url": "https://www.tiwall.com/news/zan6.shouro",
-   "source": "تیوال",
-   "kind": "other",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15"
-  },
-  {
-   "id": "d06b8efdaeea",
-   "title": "فراخوان جشنواره موسیقی فجر منتشر شد؛ اعلام تاریخ برگزاری",
-   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/208926-%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D9%81%D8%AC%D8%B1-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15"
-  },
-  {
-   "id": "cf19415e63b8",
-   "title": "نمایش «تن‌لش» به نویسندگی مهران مرادی و کارگردانی و تهیه‌کنندگی احمد بیگی، از اول آذرماه ۱۴۰۵ در سالن اصلی خانه نمایش دا روی صحنه می‌رود.",
-   "url": "https://www.tiwall.com/news/tanelash.shouro",
-   "source": "تیوال",
-   "kind": "other",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15"
-  },
-  {
-   "id": "cb84c7201d90",
-   "title": "«سرزمین پدری» قورباغه طلایی جشنواره کمرایمیج ۲۰۲۶ را به خانه برد",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208938-%D8%B3%D8%B1%D8%B2%D9%85%DB%8C%D9%86-%D9%BE%D8%AF%D8%B1%DB%8C-%D9%82%D9%88%D8%B1%D8%A8%D8%A7%D8%BA%D9%87-%D8%B7%D9%84%D8%A7%DB%8C%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%DA%A9%D9%85%D8%B1%D8%A7%DB%8C%D9%85%DB%8C%D8%AC-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AE%D8%A7%D9%86%D9%87-%D8%A8%D8%B1%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15"
-  },
-  {
-   "id": "9e801a794328",
-   "title": "نمایش جان ن و ک: علی صالحی پور باورصاد سینما مهر و ماه - سالن پلاتو - شوشتر شنبه ۲۳ تا ۲۷ آبان ۲۱:۰۰ ۲۰۰,۰۰۰ تومان خرید بلیت شوشتر",
-   "url": "https://www.tiwall.com/p/jan3",
-   "source": "تیوال",
-   "kind": "other",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15"
-  },
-  {
-   "id": "68234d19e366",
-   "title": "اعلام جدول اجرای نمایش‌های بخش «سردار آسمانی» جشنواره تئاتر مقاومت",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/208943-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%87%D8%A7%DB%8C-%D8%A8%D8%AE%D8%B4-%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D8%A2%D8%B3%D9%85%D8%A7%D9%86%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15"
-  },
-  {
-   "id": "24ca1bb2dda6",
-   "title": "اعلام اسامی راه‌یافتگان به مسابقه جشنواره‌های هنری مدرسه",
-   "url": "https://honaronline.ir/بخش-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-7/208931-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D8%B3%D8%A7%D9%85%DB%8C-%D8%B1%D8%A7%D9%87-%DB%8C%D8%A7%D9%81%D8%AA%DA%AF%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%87%D8%A7%DB%8C-%D9%87%D9%86%D8%B1%DB%8C-%D9%85%D8%AF%D8%B1%D8%B3%D9%87",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15"
-  },
-  {
-   "id": "03e97f129bcd",
-   "title": "مستند «کول‌انداز»",
-   "url": "https://tmoca.com/events/cinematheque/cinematheque-6/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15"
-  },
-  {
    "id": "ffcc3d88534f",
    "title": "دوره تصویربرداری",
    "url": "https://mftniavaran.com/class/imaging/",
@@ -1948,7 +1939,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "5d90398d30e7",
@@ -2020,7 +2011,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "30e06e9d05a8",
@@ -2092,7 +2083,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "801e2c8cd190",
@@ -2200,7 +2191,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "883fb66770b4",
@@ -2209,7 +2200,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "5dba58dcb933",
@@ -2272,7 +2263,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "e6a11076466e",
@@ -2290,7 +2281,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "c9c333f67519",
@@ -2398,7 +2389,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "06d7c7c3d18b",
@@ -2695,7 +2686,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "a4f135e5b106",
@@ -2893,7 +2884,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "67d6f8c8175e",
@@ -3229,5 +3220,5 @@
    "last_seen": "2026-12-10"
   }
  ],
- "updated": "2026-12-13T07:08+00:00"
+ "updated": "2026-12-14T02:45+00:00"
 }
