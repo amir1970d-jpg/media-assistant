@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 1
+   "count": 17
   },
   {
    "name": "کارنامه",
@@ -35,7 +35,7 @@
    "name": "باشگاه عکاسان جوان",
    "url": "https://yphc.ir",
    "status": "ok",
-   "count": 0
+   "count": 22
   },
   {
    "name": "آکادمی دیدنگار",
@@ -47,7 +47,7 @@
    "name": "مجتمع فنی تهران - نیاوران",
    "url": "https://mftniavaran.com/department/culture-art/",
    "status": "ok",
-   "count": 7
+   "count": 6
   },
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
@@ -70,11 +70,47 @@
  ],
  "items": [
   {
+   "id": "ea64e3689384",
+   "title": "داوران بخش بین‌الملل و ایران «سینماحقیقت» معرفی شدند",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209408-%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D8%A8%D8%AE%D8%B4-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "b914740f9492",
+   "title": "مستند علف ک: مریان سی. کوپر و ارنست بی. ... خانه بوکلند پنجشنبه ۲۶ آذر ۱۸:۰۰ ۲۰۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/grass5",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
    "id": "b2d7a90dfc06",
    "title": "فلاحی‌پور رفت و فیلم زندگی‌اش را ندید!",
    "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209393-%D9%81%D9%84%D8%A7%D8%AD%DB%8C-%D9%BE%D9%88%D8%B1-%D8%B1%D9%81%D8%AA-%D9%81%DB%8C%D9%84%D9%85-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%A7%D8%B4-%D8%B1%D8%A7-%D9%86%D8%AF%DB%8C%D8%AF",
    "source": "هنرآنلاین",
    "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "9ac5b43a6fbd",
+   "title": "اکران فیلم بسته فیلم کوتاه ۱۶ ک: آندره تارکوفسکی خانه هنرمندان ایران- تالار استاد ناصری سه‌شنبه ۲۴ آذر ۱۸:۰۰ ۱۶۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/shortfilm.package16",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "96abeec449ec",
+   "title": "فیلم کوتاه بوم خالی فیلم کوتاه بوم خالی ن و ک: فرزام بابائی ریپس فیلم چهارشنبه ۲۵ آذر ۱۹:۴۵ ۲۰۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/boom.khali",
+   "source": "تیوال",
+   "kind": "other",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14"
   },
@@ -97,6 +133,15 @@
    "last_seen": "2026-12-14"
   },
   {
+   "id": "8191ca033d64",
+   "title": "حضور «بچه مردم» در مسابقه بین‌الملل جشنواره کرالا",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209400-%D8%AD%D8%B6%D9%88%D8%B1-%D8%A8%DA%86%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%AF%D8%B1-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%DA%A9%D8%B1%D8%A7%D9%84%D8%A7",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
    "id": "80408cc15d87",
    "title": "نوشتن فیلمنامه «پسران بد ۵» با هوش مصنوعی",
    "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209388-%D9%86%D9%88%D8%B4%D8%AA%D9%86-%D9%81%DB%8C%D9%84%D9%85%D9%86%D8%A7%D9%85%D9%87-%D9%BE%D8%B3%D8%B1%D8%A7%D9%86-%D8%A8%D8%AF-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C",
@@ -111,6 +156,60 @@
    "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209385-%D8%B9%D9%82%D9%84-%D8%B3%D8%B1%D8%AE-%D9%BE%D8%B1%D9%85%D8%AE%D8%A7%D8%B7%D8%A8-%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%B1%D9%88%D8%B2-%DA%86%D9%87%D8%A7%D8%B1%D9%85-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%B4%D8%AF",
    "source": "هنرآنلاین",
    "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "644aecc0d5a7",
+   "title": "مستند همه‌چیز را می‌توانی ببینی فیلم و گپ کوشک باغ هنر سه‌شنبه ۲۴ آذر ۱۷:۰۰ ۲۰۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/you.can.see.everything07",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "624af9c71172",
+   "title": "برنامه روز پایانی «سینماحقیقت» با اکران ۴۶ مستند",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209403-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%B1%D9%88%D8%B2-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%A8%D8%A7-%D8%A7%DA%A9%D8%B1%D8%A7%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "5de1f852b4b3",
+   "title": "اکران فیلم ادیسه ک: کریستوفر نولان تماشاخانه هیلاج - کارگاه نمایش پنجشنبه ۲۶ آذر ۲۱:۳۰ ۳۵۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/odyssey11",
+   "source": "تیوال",
+   "kind": "workshop",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "569d547beb1c",
+   "title": "پخش نمایش «باغ آبی» به کارگردانی آشا محرابی",
+   "url": "https://honaronline.ir/بخش-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86-28/209406-%D9%BE%D8%AE%D8%B4-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A8%D8%A7%D8%BA-%D8%A2%D8%A8%DB%8C-%D8%A8%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86%DB%8C-%D8%A2%D8%B4%D8%A7-%D9%85%D8%AD%D8%B1%D8%A7%D8%A8%DB%8C",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "36d6c9bdd2bf",
+   "title": "اعلام فراخوان تولیدات کودک و نوجوان سال ۱۴۰۶ بنیاد سینمایی فارابی",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209410-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%A7%D8%AA-%DA%A9%D9%88%D8%AF%DA%A9-%D9%86%D9%88%D8%AC%D9%88%D8%A7%D9%86-%D8%B3%D8%A7%D9%84-%D8%A8%D9%86%DB%8C%D8%A7%D8%AF-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D9%81%D8%A7%D8%B1%D8%A7%D8%A8%DB%8C",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "1d67ddc2c7a8",
+   "title": "اکران فیلم موانا 2026 شهرکتاب الهیه پنجشنبه ۲۶ آذر ۱۷:۳۰ ۳۵۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/molana03",
+   "source": "تیوال",
+   "kind": "other",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14"
   },
@@ -823,7 +922,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "6862852f2acb",
@@ -922,7 +1021,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "c40864d8db9e",
@@ -958,7 +1057,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "7867bdb6f70e",
@@ -1003,7 +1102,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "ed2c05eb7412",
@@ -1228,7 +1327,7 @@
    "source": "تیوال",
    "kind": "workshop",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "4f93abc2f7fd",
@@ -1453,7 +1552,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "94cefc3a5cc0",
@@ -1984,7 +2083,7 @@
    "source": "تیوال",
    "kind": "workshop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "d96a8182b3fa",
@@ -2020,7 +2119,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "fa4ba6218a52",
@@ -2038,7 +2137,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "c73dfc11d0e5",
@@ -2047,7 +2146,7 @@
    "source": "تیوال",
    "kind": "workshop",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "c5c2213e24cb",
@@ -2056,7 +2155,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "87a4a26aadd7",
@@ -2065,7 +2164,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "bb7b817cf79b",
@@ -2164,7 +2263,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "a05bd681c1c3",
@@ -2209,7 +2308,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "455f540e169d",
@@ -2416,7 +2515,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "f90fc22af400",
@@ -2443,7 +2542,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "f47b4d760293",
@@ -2641,7 +2740,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "b1ee8f814507",
@@ -2821,7 +2920,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "77becddce5a5",
@@ -2857,7 +2956,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "6b2f6ad4fb8d",
@@ -2893,7 +2992,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "61abc3598302",
@@ -2911,7 +3010,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "5f375fb3bd34",
@@ -2974,7 +3073,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "41a821eae08a",
@@ -3109,7 +3208,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "2541b1badd46",
@@ -3220,5 +3319,5 @@
    "last_seen": "2026-12-10"
   }
  ],
- "updated": "2026-12-14T02:45+00:00"
+ "updated": "2026-12-14T23:42+00:00"
 }
