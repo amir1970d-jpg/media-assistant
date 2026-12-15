@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 17
+   "count": 14
   },
   {
    "name": "کارنامه",
@@ -41,7 +41,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 36
+   "count": 37
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 35
+   "count": 34
   },
   {
    "name": "ایسنا",
@@ -69,6 +69,69 @@
   }
  ],
  "items": [
+  {
+   "id": "fd7c61e19df3",
+   "title": "نامزدهای بخش ملی بیستمین جشنواره «سینماحقیقت» معرفی شدند",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209411-%D9%86%D8%A7%D9%85%D8%B2%D8%AF%D9%87%D8%A7%DB%8C-%D8%A8%D8%AE%D8%B4-%D9%85%D9%84%DB%8C-%D8%A8%DB%8C%D8%B3%D8%AA%D9%85%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "e74a0616cfc2",
+   "title": "جزئیاتی از مستند علی لاریجانی",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209416-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%B9%D9%84%DB%8C-%D9%84%D8%A7%D8%B1%DB%8C%D8%AC%D8%A7%D9%86%DB%8C",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "cb28d4c54bd4",
+   "title": "مهلت تحویل نسخه بازبینی فیلم‌ها به جشنواره فجر تمدید شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209423-%D9%85%D9%87%D9%84%D8%AA-%D8%AA%D8%AD%D9%88%DB%8C%D9%84-%D9%86%D8%B3%D8%AE%D9%87-%D8%A8%D8%A7%D8%B2%D8%A8%DB%8C%D9%86%DB%8C-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7-%D8%A8%D9%87-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%81%D8%AC%D8%B1-%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "c9977edb4fe6",
+   "title": "داوران مسابقه‌ ملی جشنواره «سینماحقیقت» معرفی شدند",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209421-%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D9%85%D9%84%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ad6a4d972c14",
+   "title": "شفاف‌سازی درباره بودجه نمایشگاه کتاب",
+   "url": "https://honaronline.ir/بخش-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-8/209413-%D8%B4%D9%81%D8%A7%D9%81-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%A9%D8%AA%D8%A7%D8%A8",
+   "source": "هنرآنلاین",
+   "kind": "exhibition",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "3b51f8c62e8c",
+   "title": "۵ مستند پرمخاطب «سینماحقیقت»",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209418-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D9%BE%D8%B1%D9%85%D8%AE%D8%A7%D8%B7%D8%A8-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "385a05006cb6",
+   "title": "برگزیدگان جشنواره موسیقی جوان بدون کنکور به دانشگاه می‌روند؟",
+   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209419-%D8%A8%D8%B1%DA%AF%D8%B2%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%D8%A8%D8%AF%D9%88%D9%86-%DA%A9%D9%86%DA%A9%D9%88%D8%B1-%D8%A8%D9%87-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%85%DB%8C-%D8%B1%D9%88%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
   {
    "id": "ea64e3689384",
    "title": "داوران بخش بین‌الملل و ایران «سینماحقیقت» معرفی شدند",
@@ -490,7 +553,7 @@
    "source": "موزه هنرهای معاصر تهران",
    "kind": "exhibition",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "c1ddfa5c4e85",
@@ -499,7 +562,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "9747e9f71f57",
@@ -517,7 +580,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "7e44ad226780",
@@ -553,7 +616,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "058824232f80",
@@ -1723,7 +1786,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "013c8e80804b",
@@ -1825,15 +1888,6 @@
    "last_seen": "2026-11-17"
   },
   {
-   "id": "91f658e41586",
-   "title": "سیاستگذاری در فیلم‌سریال سازی؛ «تولد یک نجیب‌زاده» کی به آنتن می‌رسد؟",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208946-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%81%DB%8C%D9%84%D9%85-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AA%D9%88%D9%84%D8%AF-%DB%8C%DA%A9-%D9%86%D8%AC%DB%8C%D8%A8-%D8%B2%D8%A7%D8%AF%D9%87-%DA%A9%DB%8C-%D8%A8%D9%87-%D8%A2%D9%86%D8%AA%D9%86-%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16"
-  },
-  {
    "id": "ffcc3d88534f",
    "title": "دوره تصویربرداری",
    "url": "https://mftniavaran.com/class/imaging/",
@@ -1931,15 +1985,6 @@
    "kind": "other",
    "first_seen": "2026-11-10",
    "last_seen": "2026-11-20"
-  },
-  {
-   "id": "f4d1e265e93d",
-   "title": "نمایش مستند «رودخانه‌ای زیر رودخانه»",
-   "url": "https://tmoca.com/events/cinematheque/%d9%86%d9%85%d8%a7%db%8c%d8%b4-%d9%85%d8%b3%d8%aa%d9%86%d8%af-%d8%b1%d9%88%d8%af%d8%ae%d8%a7%d9%86%d9%87%d8%a7%db%8c-%d8%b2%db%8c%d8%b1-%d8%b1%d9%88%d8%af%d8%ae%d8%a7%d9%86%d9%87/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-11-16"
   },
   {
    "id": "ad38a84b66bd",
@@ -2173,7 +2218,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ae56cdc68803",
@@ -2245,7 +2290,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "aa9f70a42cfb",
@@ -2389,7 +2434,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "c6dc0b4e2bbd",
@@ -3046,7 +3091,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "4d4cd247523d",
@@ -3244,7 +3289,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "1b1ddf3a0e3a",
@@ -3319,5 +3364,5 @@
    "last_seen": "2026-12-10"
   }
  ],
- "updated": "2026-12-14T23:42+00:00"
+ "updated": "2026-12-15T17:15+00:00"
 }
