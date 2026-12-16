@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 14
+   "count": 15
   },
   {
    "name": "کارنامه",
@@ -35,13 +35,13 @@
    "name": "باشگاه عکاسان جوان",
    "url": "https://yphc.ir",
    "status": "ok",
-   "count": 22
+   "count": 0
   },
   {
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 34
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -59,7 +59,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 34
+   "count": 36
   },
   {
    "name": "ایسنا",
@@ -69,6 +69,60 @@
   }
  ],
  "items": [
+  {
+   "id": "b0ec5ccc5af4",
+   "title": "اکران و نقد فیلم هر بار - فیلم و گپ فیلم‌و‌گپ ک: ساندرا وولنر کوشک باغ هنر شنبه ۲۸ آذر ۱۸:۰۰ ۲۰۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/everytime02",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "a8271dbc3eee",
+   "title": "مستندسازان روایتگر استقلال و عزت ایران",
+   "url": "https://honaronline.ir/بخش-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF-101/209426-%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D8%B3%D8%A7%D8%B2%D8%A7%D9%86-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DA%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%B9%D8%B2%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "71ad2ea69aa0",
+   "title": "برپایی فیلم‌کنسرت «شهزاده رویا» با مساعدت وزیر ارشاد",
+   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209430-%D8%A8%D8%B1%D9%BE%D8%A7%DB%8C%DB%8C-%D9%81%DB%8C%D9%84%D9%85-%DA%A9%D9%86%D8%B3%D8%B1%D8%AA-%D8%B4%D9%87%D8%B2%D8%A7%D8%AF%D9%87-%D8%B1%D9%88%DB%8C%D8%A7-%D8%A8%D8%A7-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%AA-%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "57505ec550c7",
+   "title": "امیرحسین آرمان در نقش شهید ناو دنا + عکس",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209428-%D8%A7%D9%85%DB%8C%D8%B1%D8%AD%D8%B3%DB%8C%D9%86-%D8%A2%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D9%86%D9%82%D8%B4-%D8%B4%D9%87%DB%8C%D8%AF-%D9%86%D8%A7%D9%88-%D8%AF%D9%86%D8%A7-%D8%B9%DA%A9%D8%B3",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "3e05d9c951d8",
+   "title": "«سینماحقیقت ۲۰» در ایستگاه پایانی؛ «شاهبانو و عالیجناب» منتخب مردم شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209424-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C-%D8%B4%D8%A7%D9%87%D8%A8%D8%A7%D9%86%D9%88-%D8%B9%D8%A7%D9%84%DB%8C%D8%AC%D9%86%D8%A7%D8%A8-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%85%D8%B1%D8%AF%D9%85-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "0169ce8d2bf2",
+   "title": "اعلام اجراهای روز هفتم جشنواره موسیقی جوان/ «مُدام» روی صحنه می‌رود",
+   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209429-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D8%AC%D8%B1%D8%A7%D9%87%D8%A7%DB%8C-%D8%B1%D9%88%D8%B2-%D9%87%D9%81%D8%AA%D9%85-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%D8%AF%D8%A7%D9%85-%D8%B1%D9%88%DB%8C-%D8%B5%D8%AD%D9%86%D9%87-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
   {
    "id": "fd7c61e19df3",
    "title": "نامزدهای بخش ملی بیستمین جشنواره «سینماحقیقت» معرفی شدند",
@@ -1066,7 +1120,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "d77e63b05576",
@@ -1843,24 +1897,6 @@
    "last_seen": "2026-11-18"
   },
   {
-   "id": "dcf9f926363f",
-   "title": "کاتالوگ نمایشگاه «مینی‌مالیسم و کانسپچوال آرت در هنر میانه قرن بیستم»",
-   "url": "https://tmoca.com/cultural-products/publications/%da%a9%d8%a7%d8%aa%d8%a7%d9%84%d9%88%da%af-%d9%86%d9%85%d8%a7%db%8c%d8%b4%da%af%d8%a7%d9%87-%d9%85%db%8c%d9%86%db%8c%d9%85%d8%a7%d9%84%db%8c%d8%b3%d9%85-%d9%88-%da%a9%d8%a7%d9%86%d8%b3/",
-   "source": "موزه هنرهای معاصر تهران",
-   "kind": "exhibition",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-11-17"
-  },
-  {
-   "id": "d73e8347581d",
-   "title": "پوستر دوم نمایش «تن‌ لش» به کارگردانی احمد بیگی منتشر شد.",
-   "url": "https://www.tiwall.com/news/tanelash.poster",
-   "source": "تیوال",
-   "kind": "other",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-11-17"
-  },
-  {
    "id": "cd0e446de71f",
    "title": "دومین نشست از سلسله ‌نشست‌های مرتبط با نمایشگاه «در جستجوی ایران»",
    "url": "https://tmoca.com/news/%d8%af%d9%88%d9%85%db%8c%d9%86-%d9%86%d8%b4%d8%b3%d8%aa-%d8%a7%d8%b2-%d8%b3%d9%84%d8%b3%d9%84%d9%87-%d9%86%d8%b4%d8%b3%d8%aa%d9%87%d8%a7%db%8c-%d9%85%d8%b1%d8%aa%d8%a8%d8%b7-%d8%a8/",
@@ -1877,15 +1913,6 @@
    "kind": "exhibition",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-24"
-  },
-  {
-   "id": "43d8a5c49e46",
-   "title": "نمایش «رفتاربانان» به نویسندگی علی حسین‌زاده و محمود اشرف‌زارعی و طراحی و کارگردانی علی حسین‌زاده، از اواسط آذرماه روی صحنه می‌رود.",
-   "url": "https://www.tiwall.com/news/nan2.alihoseinzadeh",
-   "source": "تیوال",
-   "kind": "other",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-11-17"
   },
   {
    "id": "ffcc3d88534f",
@@ -2047,7 +2074,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "0703cf1d1ea6",
@@ -2461,7 +2488,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "8aa0b8940500",
@@ -2947,7 +2974,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "7d5df6cb48d9",
@@ -3364,5 +3391,5 @@
    "last_seen": "2026-12-10"
   }
  ],
- "updated": "2026-12-15T17:15+00:00"
+ "updated": "2026-12-16T08:12+00:00"
 }
