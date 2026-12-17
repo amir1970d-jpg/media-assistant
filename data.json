@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 15
+   "count": 17
   },
   {
    "name": "کارنامه",
@@ -42,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 34
+   "count": 36
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -53,14 +53,15 @@
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
    "url": "https://mftzf.com/departments/هنر-و-سینما/عکاسی-و-تصویر-برداری",
-   "status": "ok",
-   "count": 12
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='mftzf.com', port=443): Read timed out.",
+   "count": 0
   },
   {
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 37
+   "count": 33
   },
   {
    "name": "ایسنا",
@@ -71,11 +72,29 @@
  ],
  "items": [
   {
+   "id": "edbaf7068a8c",
+   "title": "تغییر زمان اعلام برگزیدگان جشن خانه سینما",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209447-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%A8%D8%B1%DA%AF%D8%B2%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%AC%D8%B4%D9%86-%D8%AE%D8%A7%D9%86%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
    "id": "db693c9ae37a",
    "title": "نمایش آنابل ک: پارمیدا ثابت / ن: مهدی (سینا) ثابت پردیس سینمایی امین تارخ - شیراز ۰۱ تا ۱۰ دی ۱۹:۰۰ ۴۰۰,۰۰۰ تومان خرید بلیت شیراز",
    "url": "https://www.tiwall.com/p/annabelle05",
    "source": "تیوال",
    "kind": "other",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "id": "936cdbc2466d",
+   "title": "قرار ملاقات سوسن پرور و سیاوش مفیدی در «تقاطع ولیعصر جمهوری» + عکس",
+   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/209444-%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%B3%D9%88%D8%B3%D9%86-%D9%BE%D8%B1%D9%88%D8%B1-%D8%B3%DB%8C%D8%A7%D9%88%D8%B4-%D9%85%D9%81%DB%8C%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%82%D8%A7%D8%B7%D8%B9-%D9%88%D9%84%DB%8C%D8%B9%D8%B5%D8%B1-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%B9%DA%A9%D8%B3",
+   "source": "هنرآنلاین",
+   "kind": "news",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -2183,7 +2202,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "fdb61c89afa0",
@@ -2399,7 +2418,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "8994a1317086",
@@ -2615,7 +2634,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "fba0b8ba504e",
@@ -2759,7 +2778,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d3ef929d42cc",
@@ -3437,5 +3456,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-17T11:59+00:00"
+ "updated": "2026-12-17T17:40+00:00"
 }
