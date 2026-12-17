@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 14
+   "count": 15
   },
   {
    "name": "کارنامه",
@@ -42,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 34
+   "count": 37
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -70,6 +70,24 @@
   }
  ],
  "items": [
+  {
+   "id": "db693c9ae37a",
+   "title": "نمایش آنابل ک: پارمیدا ثابت / ن: مهدی (سینا) ثابت پردیس سینمایی امین تارخ - شیراز ۰۱ تا ۱۰ دی ۱۹:۰۰ ۴۰۰,۰۰۰ تومان خرید بلیت شیراز",
+   "url": "https://www.tiwall.com/p/annabelle05",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "id": "0ddb77fff4d4",
+   "title": "جنگ یلدایی سگ‌های نگهبان با حضور آقاجون و انار پردیس سینمایی شمیران - سالن پنج (قرمز) جمعه ۲۷ آذر ۱۵:۳۰ ۸۰۰,۰۰۰ تا ۳۵۰,۰۰۰ تومان خرید بلیت ٪۲۰",
+   "url": "https://www.tiwall.com/p/shabeyalda11",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
   {
    "id": "c13eba2fb1fc",
    "title": "واکنش سیمافیلم درباره تصویر حاشیه ساز سریال «نسخه آزمایشی»",
@@ -536,7 +554,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "113aa4879fff",
@@ -1211,7 +1229,7 @@
    "source": "تیوال",
    "kind": "workshop",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "7eaf77a2d4f4",
@@ -1238,7 +1256,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "4936d63d8309",
@@ -1898,51 +1916,6 @@
    "last_seen": "2026-11-19"
   },
   {
-   "id": "8a426cf2c7a4",
-   "title": "فیلمبرداری «۱۴ یار اوشن» باز هم عقب افتاد؛ خبر جدید از «F۱»",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208964-%D9%81%DB%8C%D9%84%D9%85%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%DB%8C%D8%A7%D8%B1-%D8%A7%D9%88%D8%B4%D9%86-%D8%A8%D8%A7%D8%B2-%D9%87%D9%85-%D8%B9%D9%82%D8%A8-%D8%A7%D9%81%D8%AA%D8%A7%D8%AF-%D8%AE%D8%A8%D8%B1-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A7%D8%B2",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18"
-  },
-  {
-   "id": "87525dc82bd2",
-   "title": "فیلمبرداری فیلم پنجاه و یکم وودی آلن تمام شد",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208975-%D9%81%DB%8C%D9%84%D9%85%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D9%81%DB%8C%D9%84%D9%85-%D9%BE%D9%86%D8%AC%D8%A7%D9%87-%DB%8C%DA%A9%D9%85-%D9%88%D9%88%D8%AF%DB%8C-%D8%A2%D9%84%D9%86-%D8%AA%D9%85%D8%A7%D9%85-%D8%B4%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18"
-  },
-  {
-   "id": "340666277a86",
-   "title": "«ذوق‌مرگ» شدن پژمان جمشیدی با رقص کردی + فیلم",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/208967-%D8%B0%D9%88%D9%82-%D9%85%D8%B1%DA%AF-%D8%B4%D8%AF%D9%86-%D9%BE%DA%98%D9%85%D8%A7%D9%86-%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%A8%D8%A7-%D8%B1%D9%82%D8%B5-%DA%A9%D8%B1%D8%AF%DB%8C-%D9%81%DB%8C%D9%84%D9%85",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18"
-  },
-  {
-   "id": "32c84fd802cc",
-   "title": "پیام وزیر فرهنگ برای جشنواره تئاتر مقاومت",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/208960-%D9%BE%DB%8C%D8%A7%D9%85-%D9%88%D8%B2%DB%8C%D8%B1-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18"
-  },
-  {
-   "id": "2a78d7f36e39",
-   "title": "از خارک تا خرم‌آباد؛‌ نامزدی هشت اثر در جشنواره تئاتر کودک و نوجوان",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/208965-%D8%A7%D8%B2-%D8%AE%D8%A7%D8%B1%DA%A9-%D8%AA%D8%A7-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D9%86%D8%A7%D9%85%D8%B2%D8%AF%DB%8C-%D9%87%D8%B4%D8%AA-%D8%A7%D8%AB%D8%B1-%D8%AF%D8%B1-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%DA%A9%D9%88%D8%AF%DA%A9-%D9%86%D9%88%D8%AC%D9%88%D8%A7%D9%86",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18"
-  },
-  {
    "id": "cd0e446de71f",
    "title": "دومین نشست از سلسله ‌نشست‌های مرتبط با نمایشگاه «در جستجوی ایران»",
    "url": "https://tmoca.com/news/%d8%af%d9%88%d9%85%db%8c%d9%86-%d9%86%d8%b4%d8%b3%d8%aa-%d8%a7%d8%b2-%d8%b3%d9%84%d8%b3%d9%84%d9%87-%d9%86%d8%b4%d8%b3%d8%aa%d9%87%d8%a7%db%8c-%d9%85%d8%b1%d8%aa%d8%a8%d8%b7-%d8%a8/",
@@ -2102,7 +2075,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "1da83012a682",
@@ -2138,7 +2111,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "92882029866d",
@@ -2309,7 +2282,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "5c920956ea6d",
@@ -2345,7 +2318,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "c65d7ecd5c2f",
@@ -2471,7 +2444,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ff8a32a38871",
@@ -2624,7 +2597,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "faa90c344602",
@@ -2642,7 +2615,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "f523a395c41b",
@@ -2669,7 +2642,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ef0a48325548",
@@ -2678,7 +2651,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "e631608f5021",
@@ -2687,7 +2660,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "e30ba8e842e8",
@@ -2696,7 +2669,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "de2a8cafe720",
@@ -2714,7 +2687,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "db3d493afb85",
@@ -2723,7 +2696,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "da736223c080",
@@ -2732,7 +2705,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d6fbe061bf2f",
@@ -2741,7 +2714,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d65cff50b456",
@@ -2750,7 +2723,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d56fe4ddc846",
@@ -2768,7 +2741,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d359a045fc6b",
@@ -2786,7 +2759,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "c8d45bd88a9a",
@@ -2804,7 +2777,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "be553b373627",
@@ -2822,7 +2795,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "b6d9f85dc779",
@@ -2840,7 +2813,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "b2200cc5940c",
@@ -2849,7 +2822,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "b219afac8aa7",
@@ -2867,7 +2840,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "b0a11270943e",
@@ -2876,7 +2849,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "aeec96d4e2e7",
@@ -2885,7 +2858,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ac97144e740c",
@@ -2894,7 +2867,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "a8c8860e73f0",
@@ -2921,7 +2894,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "a25d966adee6",
@@ -2948,7 +2921,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "99fb13e3c8e9",
@@ -2966,7 +2939,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "90f06104562f",
@@ -2975,7 +2948,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "8e68214316e5",
@@ -2984,7 +2957,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "8e172b491651",
@@ -2993,7 +2966,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "8ad513c7cdd6",
@@ -3002,7 +2975,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "80597dc36e69",
@@ -3011,7 +2984,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "7e9645ada613",
@@ -3029,7 +3002,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "7c6feccc9280",
@@ -3047,7 +3020,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "76581af56e71",
@@ -3056,7 +3029,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "6fbafc184a99",
@@ -3065,7 +3038,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "6e5eceb57415",
@@ -3083,7 +3056,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "69f05a9c6cec",
@@ -3092,7 +3065,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "6928fb2e03f8",
@@ -3119,7 +3092,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "5f39ea4a0cc3",
@@ -3146,7 +3119,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "52e5c10220a8",
@@ -3155,7 +3128,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "5047551409f7",
@@ -3173,7 +3146,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "46c416b31c15",
@@ -3182,7 +3155,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "446aade253ef",
@@ -3200,7 +3173,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "41a226a1fbc3",
@@ -3218,7 +3191,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "404e5ca1abb4",
@@ -3236,7 +3209,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "3bc3c6c97e8b",
@@ -3263,7 +3236,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "359cfd324c87",
@@ -3272,7 +3245,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "35425423a5ff",
@@ -3281,7 +3254,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "34ea31e96dff",
@@ -3290,7 +3263,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "34c2a7e4ee09",
@@ -3299,7 +3272,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "28b7fb8f5032",
@@ -3308,7 +3281,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "26ee642425a2",
@@ -3317,7 +3290,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "268c299635bf",
@@ -3371,7 +3344,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "1360746412c7",
@@ -3389,7 +3362,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0d1d9d3412f8",
@@ -3398,7 +3371,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0b4825f79680",
@@ -3407,7 +3380,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0ac907a5d117",
@@ -3416,7 +3389,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "08234a326161",
@@ -3425,7 +3398,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "02072f23aa7c",
@@ -3434,8 +3407,8 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-16T20:30+00:00"
+ "updated": "2026-12-17T03:41+00:00"
 }
