@@ -42,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 34
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -76,6 +76,33 @@
    "url": "https://www.tiwall.com/p/annabelle05",
    "source": "تیوال",
    "kind": "other",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "id": "9279ab74f635",
+   "title": "در روز شلوغ نوزدهمین جشنواره موسیقی جوان چه گذشت؟",
+   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209439-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B4%D9%84%D9%88%D8%BA-%D9%86%D9%88%D8%B2%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%DA%86%D9%87-%DA%AF%D8%B0%D8%B4%D8%AA",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "id": "71493e208012",
+   "title": "نوید محمدزاده شاه اسماعیل دوم  شد+ عکس",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209438-%D9%86%D9%88%DB%8C%D8%AF-%D9%85%D8%AD%D9%85%D8%AF%D8%B2%D8%A7%D8%AF%D9%87-%D8%B4%D8%A7%D9%87-%D8%A7%D8%B3%D9%85%D8%A7%D8%B9%DB%8C%D9%84-%D8%AF%D9%88%D9%85-%D8%B4%D8%AF-%D8%B9%DA%A9%D8%B3",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "id": "381115ee9afc",
+   "title": "اکران فیلم مخمصه Heat تماشاخانه هیلاج - کارگاه نمایش جمعه ۰۴ دی ۲۱:۱۵ ۳۵۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/heat02",
+   "source": "تیوال",
+   "kind": "workshop",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -2066,7 +2093,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "9162c3b33d79",
@@ -2147,7 +2174,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "02caeaea5fc8",
@@ -2462,7 +2489,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "cb3bf358e550",
@@ -2498,7 +2525,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "99510847ea60",
@@ -2750,7 +2777,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ccebf0ee8e4e",
@@ -3218,7 +3245,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "3a51cde16a5e",
@@ -3227,7 +3254,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "37dd527d5847",
@@ -3410,5 +3437,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-17T03:41+00:00"
+ "updated": "2026-12-17T11:59+00:00"
 }
