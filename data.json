@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 13
+   "count": 10
   },
   {
    "name": "کارنامه",
@@ -35,9 +35,8 @@
   {
    "name": "باشگاه عکاسان جوان",
    "url": "https://yphc.ir",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='yphc.ir', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL",
-   "count": 0
+   "status": "ok",
+   "count": 22
   },
   {
    "name": "آکادمی دیدنگار",
@@ -3483,5 +3482,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-18T17:00+00:00"
+ "updated": "2026-12-18T21:22+00:00"
 }
