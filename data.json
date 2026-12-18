@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 12
+   "count": 13
   },
   {
    "name": "کارنامه",
@@ -35,8 +35,9 @@
   {
    "name": "باشگاه عکاسان جوان",
    "url": "https://yphc.ir",
-   "status": "ok",
-   "count": 22
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='yphc.ir', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL",
+   "count": 0
   },
   {
    "name": "آکادمی دیدنگار",
@@ -2219,7 +2220,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "35760f7a8f19",
@@ -2444,7 +2445,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "9c838715f51b",
@@ -2606,7 +2607,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "760d496f0f74",
@@ -2966,7 +2967,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "a4738552cdda",
@@ -3482,5 +3483,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-18T11:42+00:00"
+ "updated": "2026-12-18T17:00+00:00"
 }
