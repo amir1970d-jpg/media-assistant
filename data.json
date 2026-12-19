@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 11
+   "count": 12
   },
   {
    "name": "کارنامه",
@@ -42,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 36
+   "count": 37
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -60,7 +60,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 30
+   "count": 26
   },
   {
    "name": "ایسنا",
@@ -70,6 +70,24 @@
   }
  ],
  "items": [
+  {
+   "id": "b2aa7fc01e71",
+   "title": "فروش ۶۰ میلیاردی سینمای ایران طی یک هفته",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209459-%D9%81%D8%B1%D9%88%D8%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B7%DB%8C-%DB%8C%DA%A9-%D9%87%D9%81%D8%AA%D9%87",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "id": "7264683f017b",
+   "title": "بلیت سینما در روزهای پنجشنبه‌ و جمعه‌ گران شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209465-%D8%A8%D9%84%DB%8C%D8%AA-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AC%D9%85%D8%B9%D9%87-%DA%AF%D8%B1%D8%A7%D9%86-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
   {
    "id": "e7ab398cbe29",
    "title": "گالری‌گردی در آخرین جمعه پائیز ۱۴۰۵",
@@ -2147,7 +2165,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-19"
   },
   {
    "id": "01f060121eb6",
@@ -3446,5 +3464,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-19T02:51+00:00"
+ "updated": "2026-12-19T11:08+00:00"
 }
