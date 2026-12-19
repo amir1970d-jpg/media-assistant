@@ -59,8 +59,9 @@
   {
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
-   "status": "ok",
-   "count": 26
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='honaronline.ir', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8",
+   "count": 0
   },
   {
    "name": "ایسنا",
@@ -3464,5 +3465,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-19T11:08+00:00"
+ "updated": "2026-12-19T16:08+00:00"
 }
