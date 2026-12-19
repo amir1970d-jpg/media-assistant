@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 12
+   "count": 13
   },
   {
    "name": "کارنامه",
@@ -29,7 +29,7 @@
    "name": "مدرسه فیلمسازی مستند دانشگاه تهران",
    "url": "https://eec.ut.ac.ir",
    "status": "error",
-   "error": "HTTPSConnectionPool(host='eec.ut.ac.ir', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTT",
+   "error": "HTTPSConnectionPool(host='eec.ut.ac.ir', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTT",
    "count": 0
   },
   {
@@ -42,13 +42,13 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 38
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
    "url": "https://mftniavaran.com/department/culture-art/",
    "status": "ok",
-   "count": 5
+   "count": 4
   },
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
@@ -59,9 +59,8 @@
   {
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='honaronline.ir', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8",
-   "count": 0
+   "status": "ok",
+   "count": 27
   },
   {
    "name": "ایسنا",
@@ -84,6 +83,15 @@
    "id": "7264683f017b",
    "title": "بلیت سینما در روزهای پنجشنبه‌ و جمعه‌ گران شد",
    "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209465-%D8%A8%D9%84%DB%8C%D8%AA-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AC%D9%85%D8%B9%D9%87-%DA%AF%D8%B1%D8%A7%D9%86-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "id": "1847cbe5db79",
+   "title": "اکران فیلم‌های منتخب «سینماحقیقت» در ۳۰ استان شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209472-%D8%A7%DA%A9%D8%B1%D8%A7%D9%86-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D8%AD%D9%82%DB%8C%D9%82%D8%AA-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B4%D8%AF",
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-12-19",
@@ -2373,7 +2381,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-19"
   },
   {
    "id": "c8af11b0e18a",
@@ -2832,7 +2840,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-19"
   },
   {
    "id": "c8409a24fa5d",
@@ -2868,7 +2876,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-19"
   },
   {
    "id": "b5f0fb571e1e",
@@ -3381,7 +3389,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-19"
   },
   {
    "id": "1b717cfcb296",
@@ -3465,5 +3473,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-19T16:08+00:00"
+ "updated": "2026-12-19T20:39+00:00"
 }
