@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 15
+   "count": 16
   },
   {
    "name": "کارنامه",
@@ -23,7 +23,7 @@
    "name": "موزه هنرهای معاصر تهران",
    "url": "https://tmoca.com",
    "status": "ok",
-   "count": 5
+   "count": 6
   },
   {
    "name": "مدرسه فیلمسازی مستند دانشگاه تهران",
@@ -42,13 +42,13 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 38
+   "count": 36
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
    "url": "https://mftniavaran.com/department/culture-art/",
    "status": "ok",
-   "count": 6
+   "count": 7
   },
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
@@ -60,7 +60,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 26
+   "count": 27
   },
   {
    "name": "ایسنا",
@@ -89,6 +89,24 @@
    "last_seen": "2026-12-20"
   },
   {
+   "id": "cbdd509223c5",
+   "title": "گزارش تصویری از نمایشگاه «جست‌وجوی ایران» در گنجینه موزه هنرهای معاصر تهران",
+   "url": "https://tmoca.com/photo-report/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d8%a7%d8%b2-%d9%86%d9%85%d8%a7%db%8c%d8%b4%da%af%d8%a7%d9%87-%d8%ac%d8%b3%d8%aa%d9%88%d8%ac%d9%88%db%8c-%d8%a7%db%8c/",
+   "source": "موزه هنرهای معاصر تهران",
+   "kind": "exhibition",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "id": "a4e7d8ac55f9",
+   "title": "اسامی آثار راه‌یافته به بخش پویانمایی جشنواره فیلم رضوی اعلام شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209491-%D8%A7%D8%B3%D8%A7%D9%85%DB%8C-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%B1%D8%A7%D9%87-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-%D8%A8%D9%87-%D8%A8%D8%AE%D8%B4-%D9%BE%D9%88%DB%8C%D8%A7%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%81%DB%8C%D9%84%D9%85-%D8%B1%D8%B6%D9%88%DB%8C-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
    "id": "8cc427e6ec95",
    "title": "اکران فیلم فیورد خانه هنرمندان ایران- تالار استاد ناصری جمعه ۰۴ دی ۱۷:۰۰ ۱۶۰,۰۰۰ تومان خرید بلیت",
    "url": "https://www.tiwall.com/p/fjord05",
@@ -107,11 +125,29 @@
    "last_seen": "2026-12-20"
   },
   {
+   "id": "8518964cb051",
+   "title": "اکران فیلم جنگل وحشی خانه هنرمندان ایران- تالار استاد ناصری پنجشنبه ۰۳ دی ۱۸:۰۰ ۱۶۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/wildwood02",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
    "id": "5562a15d4b84",
    "title": "فیلم ادیسه تماشاخانه هیلاج - کارگاه نمایش پنجشنبه ۰۳ دی ۲۱:۰۰ ۳۵۰,۰۰۰ تومان خرید بلیت ٪۲۰",
    "url": "https://www.tiwall.com/p/odyssey12",
    "source": "تیوال",
    "kind": "workshop",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "id": "4a3acf85d678",
+   "title": "انتشار پوستر فیلم سینمایی «شمال از جنوب غربی»",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209484-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D9%BE%D9%88%D8%B3%D8%AA%D8%B1-%D9%81%DB%8C%D9%84%D9%85-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D8%B2-%D8%AC%D9%86%D9%88%D8%A8-%D8%BA%D8%B1%D8%A8%DB%8C",
+   "source": "هنرآنلاین",
+   "kind": "news",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20"
   },
@@ -2012,7 +2048,7 @@
    "source": "مجتمع فنی تهران - نیاوران",
    "kind": "workshop",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "dfdcca9bf363",
@@ -2174,7 +2210,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "89ec57a9a1fd",
@@ -2840,7 +2876,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "bbcd5c033af2",
@@ -3455,5 +3491,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-20T11:17+00:00"
+ "updated": "2026-12-20T16:25+00:00"
 }
