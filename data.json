@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 16
+   "count": 1
   },
   {
    "name": "کارنامه",
@@ -23,7 +23,7 @@
    "name": "موزه هنرهای معاصر تهران",
    "url": "https://tmoca.com",
    "status": "ok",
-   "count": 6
+   "count": 5
   },
   {
    "name": "مدرسه فیلمسازی مستند دانشگاه تهران",
@@ -47,8 +47,9 @@
   {
    "name": "مجتمع فنی تهران - نیاوران",
    "url": "https://mftniavaran.com/department/culture-art/",
-   "status": "ok",
-   "count": 7
+   "status": "error",
+   "error": "418 Client Error:  for url: https://mftniavaran.com/department/culture-art/",
+   "count": 0
   },
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
@@ -70,6 +71,51 @@
   }
  ],
  "items": [
+  {
+   "id": "ff14e4f70b9d",
+   "title": "آغاز نمایشگاه مجازی کتاب تهران از ۳۰ دی",
+   "url": "https://honaronline.ir/بخش-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-8/209497-%D8%A2%D8%BA%D8%A7%D8%B2-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D8%AF%DB%8C",
+   "source": "هنرآنلاین",
+   "kind": "exhibition",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "id": "72c427cdce8f",
+   "title": "آموزش آفلاین عکاسی جامع",
+   "url": "https://academy.didnegar.com/product/offline-digital-photography-training/",
+   "source": "آکادمی دیدنگار",
+   "kind": "workshop",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "id": "3df8b8c5f728",
+   "title": "نمایش آثار فیلمسازان جوان در «سمفونی نور»",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209499-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A2%D8%AB%D8%A7%D8%B1-%D9%81%DB%8C%D9%84%D9%85%D8%B3%D8%A7%D8%B2%D8%A7%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D9%85%D9%81%D9%88%D9%86%DB%8C-%D9%86%D9%88%D8%B1",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "id": "35b3bc115027",
+   "title": "برگزیدگان ۷ سال سینمای ایران معرفی می‌شوند",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209498-%D8%A8%D8%B1%DA%AF%D8%B2%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%B3%D8%A7%D9%84-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "id": "207f5f98cd1b",
+   "title": "جشنواره بین‌المللی تئاتر ساحل جزیره کیش با معرفی برگزیدگان به کار خود پایان داد",
+   "url": "https://www.tiwall.com/news/theatre.kish",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
   {
    "id": "e9e089590d16",
    "title": "انتشار فراخوان «تجلی اراده ملی» جشنواره فیلم فجر",
@@ -2435,7 +2481,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "883fb66770b4",
@@ -2444,7 +2490,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5dba58dcb933",
@@ -2525,7 +2571,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c9c333f67519",
@@ -2624,7 +2670,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "122a374f174f",
@@ -2930,7 +2976,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "a4f135e5b106",
@@ -3455,5 +3501,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-21T02:52+00:00"
+ "updated": "2026-12-21T13:40+00:00"
 }
