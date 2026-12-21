@@ -42,14 +42,13 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 36
+   "count": 35
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
    "url": "https://mftniavaran.com/department/culture-art/",
-   "status": "error",
-   "error": "418 Client Error:  for url: https://mftniavaran.com/department/culture-art/",
-   "count": 0
+   "status": "ok",
+   "count": 7
   },
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
@@ -61,7 +60,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 27
+   "count": 28
   },
   {
    "name": "ایسنا",
@@ -86,6 +85,24 @@
    "url": "https://academy.didnegar.com/product/offline-digital-photography-training/",
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "id": "72153436efb4",
+   "title": "سه حکم جدید در چهل و پنجمین جشنواره بین‌المللی تئاتر فجر",
+   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/209504-%D8%B3%D9%87-%D8%AD%DA%A9%D9%85-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%DA%86%D9%87%D9%84-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%81%D8%AC%D8%B1",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "id": "5e8417711260",
+   "title": "فرزاد حسنی  مجری جشن خانه سینما شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209505-%D9%81%D8%B1%D8%B2%D8%A7%D8%AF-%D8%AD%D8%B3%D9%86%DB%8C-%D9%85%D8%AC%D8%B1%DB%8C-%D8%AC%D8%B4%D9%86-%D8%AE%D8%A7%D9%86%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
   },
@@ -2229,7 +2246,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5d90398d30e7",
@@ -2301,7 +2318,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "30e06e9d05a8",
@@ -3501,5 +3518,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-21T13:40+00:00"
+ "updated": "2026-12-21T23:53+00:00"
 }
