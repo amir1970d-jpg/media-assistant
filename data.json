@@ -977,7 +977,7 @@
    "source": "هنرآنلاین",
    "kind": "news",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b96c681ac72c",
@@ -1301,7 +1301,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6862852f2acb",
@@ -1400,7 +1400,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c40864d8db9e",
@@ -1436,7 +1436,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "7867bdb6f70e",
@@ -1481,7 +1481,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "ed2c05eb7412",
@@ -1931,7 +1931,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "94cefc3a5cc0",
@@ -1941,15 +1941,6 @@
    "kind": "news",
    "first_seen": "2026-11-23",
    "last_seen": "2026-11-23"
-  },
-  {
-   "id": "e4bf98bba17b",
-   "title": "«کوچ» به روستاها و شهرهای فاقد سینما می‌رود",
-   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209025-%DA%A9%D9%88%DA%86-%D8%A8%D9%87-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%D9%87%D8%A7-%D8%B4%D9%87%D8%B1%D9%87%D8%A7%DB%8C-%D9%81%D8%A7%D9%82%D8%AF-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
   },
   {
    "id": "e08f826703ab",
@@ -1968,33 +1959,6 @@
    "kind": "exhibition",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-29"
-  },
-  {
-   "id": "b111258fb272",
-   "title": "بیستمین جشنواره تئاتر مقاومت در ایستگاه پایانی؛ هنر ابزار روایت‌ است",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/209020-%D8%A8%DB%8C%D8%B3%D8%AA%D9%85%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C-%D9%87%D9%86%D8%B1-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
-  },
-  {
-   "id": "8bd43457cb31",
-   "title": "۲ انتصاب تازه در جشنواره تئاتر فجر",
-   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/209024-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%A8-%D8%AA%D8%A7%D8%B2%D9%87-%D8%AF%D8%B1-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%81%D8%AC%D8%B1",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
-  },
-  {
-   "id": "83b9c85ed585",
-   "title": "حضور ۲۵۷۸ هنرمند در جشنواره موسیقی جوان",
-   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209030-%D8%AD%D8%B6%D9%88%D8%B1-%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF-%D8%AF%D8%B1-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%AC%D9%88%D8%A7%D9%86",
-   "source": "هنرآنلاین",
-   "kind": "news",
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22"
   },
   {
    "id": "71823b5d0d75",
@@ -2264,7 +2228,7 @@
    "source": "تیوال",
    "kind": "workshop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "d96a8182b3fa",
@@ -2318,7 +2282,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "c73dfc11d0e5",
@@ -2336,7 +2300,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "87a4a26aadd7",
@@ -2345,7 +2309,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "bb7b817cf79b",
@@ -2363,7 +2327,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "801e2c8cd190",
@@ -2543,7 +2507,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "e6a11076466e",
@@ -2696,7 +2660,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f90fc22af400",
@@ -2723,7 +2687,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "f47b4d760293",
@@ -2921,7 +2885,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "b1ee8f814507",
@@ -3101,7 +3065,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "77becddce5a5",
@@ -3137,7 +3101,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "6b2f6ad4fb8d",
@@ -3173,7 +3137,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "61abc3598302",
@@ -3191,7 +3155,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "5f375fb3bd34",
@@ -3254,7 +3218,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "41a821eae08a",
@@ -3389,7 +3353,7 @@
    "source": "باشگاه عکاسان جوان",
    "kind": "exhibition",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "2541b1badd46",
@@ -3491,5 +3455,5 @@
    "last_seen": "2026-12-17"
   }
  ],
- "updated": "2026-12-20T16:25+00:00"
+ "updated": "2026-12-21T02:52+00:00"
 }
