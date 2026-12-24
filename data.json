@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 1
+   "count": 2
   },
   {
    "name": "کارنامه",
@@ -42,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 36
+   "count": 38
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -70,6 +70,15 @@
   }
  ],
  "items": [
+  {
+   "id": "8075ce378e4b",
+   "title": "نمایش‌نامه‌ی «مهمانِ جامانده» به کارگردانی احمدرضا حجارزاده خوانده می‌شود",
+   "url": "https://www.tiwall.com/news/jamandeh6.khanesh",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
   {
    "id": "78f7d1237d4b",
    "title": "«خیابان جمهوری» با ««آدم نمی‌شوند»  به سینماها آمد",
@@ -2165,7 +2174,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "1da83012a682",
@@ -2246,7 +2255,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fdb61c89afa0",
@@ -2678,7 +2687,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "fba0b8ba504e",
@@ -2840,7 +2849,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-24"
   },
   {
    "id": "ccebf0ee8e4e",
@@ -3491,5 +3500,5 @@
    "last_seen": "2026-12-24"
   }
  ],
- "updated": "2026-12-24T03:52+00:00"
+ "updated": "2026-12-24T12:53+00:00"
 }
