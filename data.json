@@ -42,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 39
+   "count": 38
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -60,7 +60,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 33
+   "count": 31
   },
   {
    "name": "ایسنا",
@@ -70,6 +70,15 @@
   }
  ],
  "items": [
+  {
+   "id": "702b902d4c81",
+   "title": "مجید مجیدی برنده جشنواره کلکته شد",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209529-%D9%85%D8%AC%DB%8C%D8%AF-%D9%85%D8%AC%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D9%86%D8%AF%D9%87-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%DA%A9%D9%84%DA%A9%D8%AA%D9%87-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
   {
    "id": "8075ce378e4b",
    "title": "نمایش‌نامه‌ی «مهمانِ جامانده» به کارگردانی احمدرضا حجارزاده خوانده می‌شود",
@@ -2327,7 +2336,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-25"
   },
   {
    "id": "5c920956ea6d",
@@ -2363,7 +2372,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-25"
   },
   {
    "id": "c65d7ecd5c2f",
@@ -2417,7 +2426,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-25"
   },
   {
    "id": "8994a1317086",
@@ -2570,7 +2579,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-25"
   },
   {
    "id": "760d496f0f74",
@@ -3401,5 +3410,5 @@
    "last_seen": "2026-12-24"
   }
  ],
- "updated": "2026-12-25T03:37+00:00"
+ "updated": "2026-12-25T12:45+00:00"
 }
