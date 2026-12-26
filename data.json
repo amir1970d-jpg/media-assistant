@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 2
+   "count": 1
   },
   {
    "name": "کارنامه",
@@ -42,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 39
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -60,7 +60,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 32
+   "count": 31
   },
   {
    "name": "ایسنا",
@@ -70,6 +70,15 @@
   }
  ],
  "items": [
+  {
+   "id": "560115326bd2",
+   "title": "در تعطیلات زمستان چند نفر به سینما رفتند؟",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209537-%D8%AF%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%DA%86%D9%86%D8%AF-%D9%86%D9%81%D8%B1-%D8%A8%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%B1%D9%81%D8%AA%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
   {
    "id": "962ea0dc3789",
    "title": "نمایشگاه جست‌وجوی ایران تا ۱۱ دی‌ماه تمدید شد",
@@ -2354,7 +2363,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "c8af11b0e18a",
@@ -2390,7 +2399,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "a315b03db217",
@@ -2462,7 +2471,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "33d1ced9734b",
@@ -2579,7 +2588,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "7557d58cc84a",
@@ -3401,5 +3410,5 @@
    "last_seen": "2026-12-24"
   }
  ],
- "updated": "2026-12-26T03:34+00:00"
+ "updated": "2026-12-26T12:01+00:00"
 }
