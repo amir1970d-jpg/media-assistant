@@ -42,13 +42,14 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 38
+   "count": 37
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
    "url": "https://mftniavaran.com/department/culture-art/",
-   "status": "ok",
-   "count": 7
+   "status": "error",
+   "error": "418 Client Error:  for url: https://mftniavaran.com/department/culture-art/",
+   "count": 0
   },
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
@@ -60,7 +61,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 29
+   "count": 28
   },
   {
    "name": "ایسنا",
@@ -70,6 +71,15 @@
   }
  ],
  "items": [
+  {
+   "id": "2b6b2255461c",
+   "title": "بازیگر برزیلی همبازی صدف اسپهبدی شد + عکس",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209551-%D8%AA%DA%AF%D8%B2%D8%A7%D8%B3-%D8%AF%D9%88-%D9%88-%D9%86%DB%8C%D9%85-%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B5%D8%AF%D9%81-%D8%A7%D8%B3%D9%BE%D9%87%D8%A8%D8%AF%DB%8C-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%AF%D8%B1-%D9%85%D8%B1%D8%AF-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84%DB%8C-%D8%B9%DA%A9%D8%B3",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
   {
    "id": "560115326bd2",
    "title": "در تعطیلات زمستان چند نفر به سینما رفتند؟",
@@ -2075,7 +2085,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-27"
   },
   {
    "id": "06e4c7315dc7",
@@ -2786,7 +2796,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-27"
   },
   {
    "id": "b5f0fb571e1e",
@@ -3347,5 +3357,5 @@
    "last_seen": "2026-12-24"
   }
  ],
- "updated": "2026-12-27T03:02+00:00"
+ "updated": "2026-12-27T12:14+00:00"
 }
