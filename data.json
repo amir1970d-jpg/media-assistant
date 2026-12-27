@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 1
+   "count": 13
   },
   {
    "name": "کارنامه",
@@ -42,14 +42,13 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 36
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
    "url": "https://mftniavaran.com/department/culture-art/",
-   "status": "error",
-   "error": "418 Client Error:  for url: https://mftniavaran.com/department/culture-art/",
-   "count": 0
+   "status": "ok",
+   "count": 7
   },
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
@@ -61,7 +60,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 28
+   "count": 27
   },
   {
    "name": "ایسنا",
@@ -72,11 +71,65 @@
  ],
  "items": [
   {
+   "id": "edf985819ffc",
+   "title": "اکران و نقد فیلم چشم در برابر چشم خانه هنرمندان ایران- تالار استاد ناصری یکشنبه ۱۳ دی ۱۷:۰۰ ۱۶۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/an.eye.for.an.eye02",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  {
+   "id": "e80e232c8ad1",
+   "title": "اکران فیلم بسته فیلم کوتاه ۱۷ خانه هنرمندان ایران- تالار استاد ناصری سه‌شنبه ۰۸ دی ۱۸:۰۰ ۱۶۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/shortfilm.package13",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  {
+   "id": "44d11551d1c2",
+   "title": "اکران و نقد فیلم ببر کاغذی کتاب الهیه دوشنبه ۰۷ دی ۱۹:۰۰ ۳۰۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/paper.tiger02",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  {
    "id": "2b6b2255461c",
    "title": "بازیگر برزیلی همبازی صدف اسپهبدی شد + عکس",
    "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209551-%D8%AA%DA%AF%D8%B2%D8%A7%D8%B3-%D8%AF%D9%88-%D9%88-%D9%86%DB%8C%D9%85-%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B5%D8%AF%D9%81-%D8%A7%D8%B3%D9%BE%D9%87%D8%A8%D8%AF%DB%8C-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%AF%D8%B1-%D9%85%D8%B1%D8%AF-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84%DB%8C-%D8%B9%DA%A9%D8%B3",
    "source": "هنرآنلاین",
    "kind": "news",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  {
+   "id": "2199df893cc7",
+   "title": "اکران و نقد فیلم دوار خانه هنرمندان ایران- تالار استاد ناصری دوشنبه ۰۷ دی ۱۷:۰۰ ۱۶۰,۰۰۰ تومان خرید بلیت",
+   "url": "https://www.tiwall.com/p/rotary02",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  {
+   "id": "06b0fc329509",
+   "title": "«جادوی عروسک‌ها» با  «مردآرام» در راه سینماها",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209555-%D8%AC%D8%A7%D8%AF%D9%88%DB%8C-%D8%B9%D8%B1%D9%88%D8%B3%DA%A9-%D9%87%D8%A7-%D8%A8%D8%A7-%D9%85%D8%B1%D8%AF%D8%A2%D8%B1%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%D9%87%D8%A7",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  {
+   "id": "053402d73472",
+   "title": "اکران فیلم دوبله گیلکی وتالشی رنگو دوبله گیلکی وتالشی رنگو سینما سپیدرود - رشت چهارشنبه ۰۹ تا ۱۲ دی ۱۷:۰۰ ۲۰۰,۰۰۰ تومان خرید بلیت رشت",
+   "url": "https://www.tiwall.com/p/rango02",
+   "source": "تیوال",
+   "kind": "other",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
   },
@@ -1590,7 +1643,7 @@
    "source": "تیوال",
    "kind": "other",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-27"
   },
   {
    "id": "d77e63b05576",
@@ -2238,7 +2291,7 @@
    "source": "تیوال",
    "kind": "workshop",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-27"
   },
   {
    "id": "c5c2213e24cb",
@@ -3357,5 +3410,5 @@
    "last_seen": "2026-12-24"
   }
  ],
- "updated": "2026-12-27T12:14+00:00"
+ "updated": "2026-12-27T21:38+00:00"
 }
