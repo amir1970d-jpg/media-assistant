@@ -4,7 +4,7 @@
    "name": "تیوال",
    "url": "https://www.tiwall.com",
    "status": "ok",
-   "count": 16
+   "count": 1
   },
   {
    "name": "کارنامه",
@@ -42,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 36
+   "count": 41
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -60,7 +60,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 27
+   "count": 28
   },
   {
    "name": "ایسنا",
@@ -70,6 +70,15 @@
   }
  ],
  "items": [
+  {
+   "id": "e45f11008393",
+   "title": "قهرمانان محبوب به سینما برمی‌گردند!",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209561-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%D8%A7%D9%86-%D9%85%D8%AD%D8%A8%D9%88%D8%A8-%D8%A8%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D8%A8%D8%B1%D9%85%DB%8C-%DA%AF%D8%B1%D8%AF%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
   {
    "id": "c6495e314966",
    "title": "نمایش شهر فراموش شده ن و ک: علی ثابت پردیس سینمایی امین تارخ - شیراز جمعه ۱۱ تا ۱۵ دی ۱۹:۰۰ ۴۰۰,۰۰۰ تومان خرید بلیت ٪۲۵ شیراز",
@@ -85,6 +94,24 @@
    "url": "https://www.tiwall.com/p/traintobusan02",
    "source": "تیوال",
    "kind": "other",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "id": "4a92c0e69017",
+   "title": "اجرای نمایش «حراج خصوصی یک فاجعه» اولین تجربه کارگردانی یاس یابنده‌زر، با استقبال مخاطبان در خانه نمایش مهرگان آغاز شد.",
+   "url": "https://www.tiwall.com/news/disaster.aghaz",
+   "source": "تیوال",
+   "kind": "other",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "id": "40e9015e6fdb",
+   "title": "پخش مستند «سرزمین پدری» با محوریت زندگی پرویز فلاحی‌پور",
+   "url": "https://honaronline.ir/بخش-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86-28/209560-%D9%BE%D8%AE%D8%B4-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%B3%D8%B1%D8%B2%D9%85%DB%8C%D9%86-%D9%BE%D8%AF%D8%B1%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AD%D9%88%D8%B1%DB%8C%D8%AA-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D9%BE%D8%B1%D9%88%DB%8C%D8%B2-%D9%81%D9%84%D8%A7%D8%AD%DB%8C-%D9%BE%D9%88%D8%B1",
+   "source": "هنرآنلاین",
+   "kind": "news",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   },
@@ -2291,7 +2318,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "801e2c8cd190",
@@ -2471,7 +2498,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "e6a11076466e",
@@ -2489,7 +2516,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "c9c333f67519",
@@ -2588,7 +2615,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "122a374f174f",
@@ -2885,7 +2912,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "a4f135e5b106",
@@ -3374,5 +3401,5 @@
    "last_seen": "2026-12-24"
   }
  ],
- "updated": "2026-12-28T03:37+00:00"
+ "updated": "2026-12-28T14:57+00:00"
 }
