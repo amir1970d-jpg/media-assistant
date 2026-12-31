@@ -42,7 +42,7 @@
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
    "status": "ok",
-   "count": 37
+   "count": 39
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -54,13 +54,13 @@
    "name": "مجتمع فنی تهران - زعفرانیه",
    "url": "https://mftzf.com/departments/هنر-و-سینما/عکاسی-و-تصویر-برداری",
    "status": "ok",
-   "count": 5
+   "count": 12
   },
   {
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 30
+   "count": 31
   },
   {
    "name": "ایسنا",
@@ -70,6 +70,69 @@
   }
  ],
  "items": [
+  {
+   "id": "e4f2989672ff",
+   "title": "همراه با فیلم‌های آخر هفته تلویزیون؛ از «نبرد الجزایر» تا «وانکا»",
+   "url": "https://honaronline.ir/بخش-%D8%B1%D8%A7%D8%AF%DB%8C%D9%88-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86-28/209592-%D9%87%D9%85%D8%B1%D8%A7%D9%87-%D8%A8%D8%A7-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7%DB%8C-%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86-%D8%A7%D8%B2-%D9%86%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%DB%8C%D8%B1-%D8%AA%D8%A7-%D9%88%D8%A7%D9%86%DA%A9%D8%A7",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "c991f32e7026",
+   "title": "نمایش «بی بی چلچله» کیومرث پوراحمد در موزه سینما",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209594-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A8%DB%8C-%D8%A8%DB%8C-%DA%86%D9%84%DA%86%D9%84%D9%87-%DA%A9%DB%8C%D9%88%D9%85%D8%B1%D8%AB-%D9%BE%D9%88%D8%B1%D8%A7%D8%AD%D9%85%D8%AF-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%D9%87-%D8%B3%DB%8C%D9%86%D9%85%D8%A7",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "76df886a98a4",
+   "title": "رکوردشکنی فیلم‌های غیرانگلیسی دربرابر هالیوودی‌ها؛ نولان پیروز می‌شود؟",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209595-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF%D8%B4%DA%A9%D9%86%DB%8C-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7%DB%8C-%D8%BA%DB%8C%D8%B1%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C-%D8%AF%D8%B1%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D9%87%D8%A7%D9%84%DB%8C%D9%88%D9%88%D8%AF%DB%8C-%D9%87%D8%A7-%D9%86%D9%88%D9%84%D8%A7%D9%86-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "6974f1ae3bd6",
+   "title": "از مسابقه عکس جشنواره تئاتر فجر چه خبر؟؛ ۵۸۲ عکس ثبت شد",
+   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/209596-%D8%A7%D8%B2-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%B9%DA%A9%D8%B3-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%81%D8%AC%D8%B1-%DA%86%D9%87-%D8%AE%D8%A8%D8%B1-%DB%B5%DB%B8%DB%B2-%D8%B9%DA%A9%D8%B3-%D8%AB%D8%A8%D8%AA-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "24c146c4b22a",
+   "title": "«تکیه کوچیک» چاوشی برای ماکان نصیری+ فیلم",
+   "url": "https://honaronline.ir/بخش-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-5/209591-%D8%AA%DA%A9%DB%8C%D9%87-%DA%A9%D9%88%DA%86%DB%8C%DA%A9-%DA%86%D8%A7%D9%88%D8%B4%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%A7%DA%A9%D8%A7%D9%86-%D9%86%D8%B5%DB%8C%D8%B1%DB%8C-%D8%B9%D8%B2%DB%8C%D8%B2%D9%85-%D8%AA%D9%88%D9%84%D8%AF%D8%AA-%D9%85%D8%A8%D8%A7%D8%B1%DA%A9",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "18d7aec3154b",
+   "title": "پژمان جمشیدی با شلوار کردی به دنبال خلبان آمریکایی + عکس",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209593-%D9%BE%DA%98%D9%85%D8%A7%D9%86-%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%A8%D8%A7-%D8%B4%D9%84%D9%88%D8%A7%D8%B1-%DA%A9%D8%B1%D8%AF%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%AE%D9%84%D8%A8%D8%A7%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%B9%DA%A9%D8%B3",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "1328c9a2acea",
+   "title": "پیش‌بینی فهرست فیلم‌ها و ستاره‌ها برای کن",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209599-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7-%D9%88-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D9%86",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
   {
    "id": "cf528acf03ba",
    "title": "«بورسیه» همچنان صدرنشین گیشه؛ کدام فیلم‌ها انتهای جدول هستند؟",
@@ -2093,7 +2156,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "9162c3b33d79",
@@ -2174,7 +2237,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "02caeaea5fc8",
@@ -2219,7 +2282,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "79c226288a01",
@@ -2291,7 +2354,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "ae56cdc68803",
@@ -2354,7 +2417,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "bc1ccc1a3c76",
@@ -2768,7 +2831,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "ccebf0ee8e4e",
@@ -2831,7 +2894,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "b2200cc5940c",
@@ -2858,7 +2921,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "b0a11270943e",
@@ -2939,7 +3002,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "90f06104562f",
@@ -2948,7 +3011,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "8e68214316e5",
@@ -2975,7 +3038,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "80597dc36e69",
@@ -3137,7 +3200,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "46c416b31c15",
@@ -3146,7 +3209,7 @@
    "source": "مجتمع فنی تهران - زعفرانیه",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "446aade253ef",
@@ -3200,7 +3263,7 @@
    "source": "آکادمی دیدنگار",
    "kind": "workshop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "3a51cde16a5e",
@@ -3383,5 +3446,5 @@
    "last_seen": "2026-12-31"
   }
  ],
- "updated": "2026-12-31T04:00+00:00"
+ "updated": "2026-12-31T13:35+00:00"
 }
