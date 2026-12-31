@@ -41,8 +41,9 @@
   {
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
-   "status": "ok",
-   "count": 39
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='academy.didnegar.com', port=443): Read timed out. (read timeout=25)",
+   "count": 0
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -53,8 +54,9 @@
   {
    "name": "مجتمع فنی تهران - زعفرانیه",
    "url": "https://mftzf.com/departments/هنر-و-سینما/عکاسی-و-تصویر-برداری",
-   "status": "ok",
-   "count": 12
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='mftzf.com', port=443): Read timed out. (read timeout=25)",
+   "count": 0
   },
   {
    "name": "هنرآنلاین",
@@ -3446,5 +3448,5 @@
    "last_seen": "2026-12-31"
   }
  ],
- "updated": "2026-12-31T13:35+00:00"
+ "updated": "2026-12-31T22:55+00:00"
 }
