@@ -41,8 +41,9 @@
   {
    "name": "آکادمی دیدنگار",
    "url": "https://academy.didnegar.com",
-   "status": "ok",
-   "count": 38
+   "status": "error",
+   "error": "HTTPSConnectionPool(host='academy.didnegar.com', port=443): Read timed out. (read timeout=25)",
+   "count": 0
   },
   {
    "name": "مجتمع فنی تهران - نیاوران",
@@ -61,7 +62,7 @@
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
    "status": "ok",
-   "count": 31
+   "count": 29
   },
   {
    "name": "ایسنا",
@@ -71,6 +72,33 @@
   }
  ],
  "items": [
+  {
+   "id": "d068f3336393",
+   "title": "پوستر چهل‌وپنجمین جشنواره بین‌المللی تئاتر فجر رونمایی شد",
+   "url": "https://honaronline.ir/بخش-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-108/209603-%D9%BE%D9%88%D8%B3%D8%AA%D8%B1-%DA%86%D9%87%D9%84-%D9%88%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D9%81%D8%AC%D8%B1-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%B4%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "a1f999e6d222",
+   "title": "روایتی از میناب در راه جشنواره فیلم فجر",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209607-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D8%A7%D8%B2-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%81%DB%8C%D9%84%D9%85-%D9%81%D8%AC%D8%B1",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "99cdf5bdb81b",
+   "title": "فیلم‌های فجر ۴۴ هنوز در صف اکران؛ کدام آثار روی پرده نرفتند؟",
+   "url": "https://honaronline.ir/بخش-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-6/209600-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7%DB%8C-%D9%81%D8%AC%D8%B1-%DB%B4%DB%B4-%D9%87%D9%86%D9%88%D8%B2-%D8%AF%D8%B1-%D8%B5%D9%81-%D8%A7%DA%A9%D8%B1%D8%A7%D9%86-%DA%A9%D8%AF%D8%A7%D9%85-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%B1%D9%88%DB%8C-%D9%BE%D8%B1%D8%AF%D9%87-%D9%86%D8%B1%D9%81%D8%AA%D9%86%D8%AF",
+   "source": "هنرآنلاین",
+   "kind": "news",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
   {
    "id": "e4f2989672ff",
    "title": "همراه با فیلم‌های آخر هفته تلویزیون؛ از «نبرد الجزایر» تا «وانکا»",
@@ -3330,5 +3358,5 @@
    "last_seen": "2026-12-31"
   }
  ],
- "updated": "2027-01-01T04:18+00:00"
+ "updated": "2027-01-01T14:03+00:00"
 }
