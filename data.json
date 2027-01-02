@@ -9,7 +9,8 @@
   {
    "name": "کارنامه",
    "url": "https://karnameh.com",
-   "status": "ok",
+   "status": "error",
+   "error": "503 Server Error: Service Temporarily Unavailable for url: https://karnameh.com/",
    "count": 0
   },
   {
@@ -62,9 +63,8 @@
   {
    "name": "هنرآنلاین",
    "url": "https://honaronline.ir",
-   "status": "error",
-   "error": "HTTPSConnectionPool(host='honaronline.ir', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<H",
-   "count": 0
+   "status": "ok",
+   "count": 29
   },
   {
    "name": "ایسنا",
@@ -3252,5 +3252,5 @@
    "last_seen": "2026-12-31"
   }
  ],
- "updated": "2027-01-02T03:54+00:00"
+ "updated": "2027-01-02T12:44+00:00"
 }
